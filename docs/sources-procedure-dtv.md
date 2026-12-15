@@ -36,3 +36,14 @@ https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necess
 ## Règle éditoriale
 
 Chaque source justifie uniquement les affirmations détaillées ci-dessus. Les offres commerciales de l'agence ne sont pas des engagements pris par l'ambassade. Les autres contenus anciens ne sont pas réputés exacts du seul fait de ces corrections ciblées.
+
+## Contrôle du 15 décembre 2026 — fonds et casier judiciaire à Paris
+
+Poste concerné : ambassade royale de Thaïlande en France, Paris. Source consultée le 15 décembre 2026 :
+
+https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/
+
+- Point 4 de la liste des pièces : relevé bancaire officiel, solde disponible et non bloqué d'au moins 15 000 euros pour chacun des trois derniers mois. Le seuil est publié directement en euros ; aucune conversion des 500 000 THB n'est utilisée pour déterminer l'exigence parisienne.
+- Point 5 : « Casier judiciaire vierge datant moins de 3 mois ». Cette durée est celle de Paris et n'est pas présentée comme une règle universelle.
+
+Application : réponse financière de `/faq` (texte visible et JSON-LD) ; quatre passages de l'article `dtv-nouvelles-regles-31-aout-2026`, dont sa FAQ commune au rendu et au JSON-LD ; description SEO de cet article. Les dates de modification éditoriale sont actualisées. Les autres affirmations de ces pages ne font pas partie de ce contrôle ciblé.

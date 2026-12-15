@@ -10,6 +10,7 @@ type Faq = {
   /** Variante éditoriale visible, sans modifier le texte structuré existant. */
   aAffichee?: string;
   lien?: { href: string; label: string };
+  source?: { href: string; label: string };
 };
 
 type Groupe = {
@@ -94,9 +95,13 @@ const groupes: Groupe[] = [
     questions: [
       {
         q: 'Faut-il bloquer 15 000 € sur mon compte pendant les 5 ans du visa ?',
-        a: "Non. La preuve n'est exigée qu'au moment de la demande, et lors d'une éventuelle extension sur place : l'argent n'est jamais bloqué ni consigné. Sur le montant, attention à une confusion répandue — l'ambassade de Paris publie son seuil directement en euros, {EUROS} par demandeur, et ce n'est pas la contre-valeur des 500 000 THB de la règle nationale, qui est plus basse. Ne convertissez pas : pour un dépôt à Paris, c'est le montant en euros qui fait foi. L'historique du compte, lui, est examiné avec attention, et je conseille de prévoir plutôt {MARGE} par personne pour n'être jamais au ras du seuil.",
-        aAffichee: "Non. La preuve n'est exigée qu'au moment de la demande, et lors d'une éventuelle extension sur place : l'argent n'est jamais bloqué ni consigné. Sur le montant, attention à une confusion répandue — l'ambassade de Paris publie son seuil directement en euros, {EUROS} par demandeur, et ce n'est pas la contre-valeur des 500 000 THB de la règle nationale, qui est plus basse. Ne convertissez pas : pour un dépôt à Paris, c'est le montant en euros qui fait foi. L'historique du compte, lui, est examiné avec attention, et je vous conseille de prévoir plutôt {MARGE} par personne pour n'être jamais au ras du seuil.",
+        a: "Non. La preuve n'est exigée qu'au moment de la demande, et lors d'une éventuelle extension sur place : l'argent n'est jamais bloqué ni consigné. Sur le montant, attention à une confusion répandue — l'ambassade de Paris publie son seuil directement en euros, {EUROS} par demandeur sur chacun des trois derniers relevés mensuels, avec un solde disponible et non bloqué. Ce montant n'est pas une conversion des 500 000 THB de la règle nationale. Ne convertissez pas : pour un dépôt à Paris, c'est le montant en euros qui fait foi. L'historique du compte, lui, est examiné avec attention, et je conseille de prévoir plutôt {MARGE} par personne pour n'être jamais au ras du seuil.",
+        aAffichee: "Non. La preuve n'est exigée qu'au moment de la demande, et lors d'une éventuelle extension sur place : l'argent n'est jamais bloqué ni consigné. Sur le montant, attention à une confusion répandue — l'ambassade de Paris publie son seuil directement en euros, {EUROS} par demandeur sur chacun des trois derniers relevés mensuels, avec un solde disponible et non bloqué. Ce montant n'est pas une conversion des 500 000 THB de la règle nationale. Ne convertissez pas : pour un dépôt à Paris, c'est le montant en euros qui fait foi. L'historique du compte, lui, est examiné avec attention, et je vous conseille de prévoir plutôt {MARGE} par personne pour n'être jamais au ras du seuil.",
         lien: { href: '/blog/fonds-bancaires-visa-dtv', label: 'Le décryptage complet des fonds bancaires' },
+        source: {
+          href: 'https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/',
+          label: 'Source : liste officielle DTV de l’ambassade de Paris',
+        },
       },
       {
         q: "Faut-il 3 ou 6 mois d'historique bancaire ?",
@@ -421,6 +426,13 @@ function FaqContenu({
                       <p className="text-gray-300 text-sm md:text-base leading-relaxed">
                         {avecMontants(f.aAffichee ?? f.a, euros)}
                       </p>
+                      {f.source && (
+                        <p className="mt-3 text-sm">
+                          <a href={f.source.href} target="_blank" rel="noopener noreferrer" className={`${g.texte} underline`}>
+                            {f.source.label}
+                          </a>
+                        </p>
+                      )}
                       {/* Le lien n'apparaît qu'une fois l'article réellement en ligne :
                           un article programmé renvoie un 404 avant sa date. */}
                       {f.lien && estPublie(f.lien.href.replace('/blog/', '')) && (
