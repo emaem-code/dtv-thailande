@@ -63,7 +63,7 @@ const articleSchema = {
     },
   },
   datePublished: '2026-06-25',
-  dateModified: '2026-06-25',
+  dateModified: '2026-12-22',
 };
 
 const faqSchema = {
@@ -136,7 +136,7 @@ export default function EVisaGuidePage() {
         </h1>
 
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 10 min · Mis à jour : {post.date} · Par{' '}
+          Lecture : 10 min · Mis à jour : 22 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="guide-depot-dossier-evisa-dtv" variant="entete" />
@@ -297,9 +297,7 @@ export default function EVisaGuidePage() {
           <div className="bg-[#111111] border border-white/5 p-6 rounded-2xl">
             <h3 className="text-xl font-bold text-white mb-2">La barrière de la langue</h3>
             <p>
-              Tout document officiel en français peut nécessiter une traduction assermentée en anglais
-              ou en thaï. Fournir un Kbis, un livret de famille ou un document d'entreprise non traduit
-              augmente fortement le risque de mise en attente.
+              Vérifiez les langues demandées pour chaque pièce. La <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:underline">liste DTV de Paris</a> exige notamment une lettre en français et en anglais pour les auto-entrepreneurs ; elle ne prévoit pas une traduction assermentée systématique de tous les documents français. Faites préciser les éventuels besoins complémentaires avant de commander une traduction.
             </p>
           </div>
         </div>

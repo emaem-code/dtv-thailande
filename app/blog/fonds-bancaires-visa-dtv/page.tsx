@@ -58,7 +58,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-01",
-  "dateModified": "2026-09-02"
+  "dateModified": "2026-12-22"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -71,7 +71,7 @@ const faqSchema = {
       name: "L'argent doit-il être en Bahts sur un compte thaïlandais ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Non. Les fonds peuvent être en euros ou dans n'importe quelle devise convertible sur votre compte bancaire européen (Crédit Agricole, BoursoBank, Revolut…). L'ambassade effectuera elle-même la conversion le jour du traitement du dossier.",
+        text: "Non. Paris publie directement un minimum de 15 000 euros disponibles sur chacun des trois derniers relevés mensuels : ce montant n'est pas une conversion des 500 000 THB. Pour un compte dans une autre devise ou un dépôt auprès d'un autre poste, vérifiez les conditions du poste compétent.",
       },
     },
     {
@@ -79,7 +79,7 @@ const faqSchema = {
       name: 'Dois-je faire traduire mes relevés de compte bancaire ?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "La question ne se pose plus vraiment depuis le 31 août 2026 : un demandeur français dépose à Paris, où la traduction assermentée est exigée. Les postes asiatiques, où les relevés en français passaient souvent, ne sont désormais ouverts qu'aux résidents légaux de ces pays. Prévoyez donc la traduction dans votre budget et votre calendrier.",
+        text: "La liste DTV de Paris ne mentionne pas de traduction assermentée systématique des relevés français. Vérifiez les consignes du poste pour les documents présentés et toute demande complémentaire avant d'engager des frais. L'absence d'une obligation générale ne garantit pas qu'aucune traduction ne sera demandée pour votre dossier.",
       },
     },
     {
@@ -103,7 +103,7 @@ const faqSchema = {
       name: 'Faut-il 3 ou 6 mois d\'historique bancaire pour le visa DTV ?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "L'exigence officielle est de 3 mois d'historique, y compris à l'ambassade de Paris qui le publie explicitement. La rumeur des 6 mois vient de dossiers où l'officier a demandé des relevés complémentaires face à des mouvements suspects. Ce qui changeait réellement d'une ambassade à l'autre, ce n'était pas la durée mais l'exigence de traduction assermentée — un arbitrage devenu sans objet depuis que le poste de dépôt est imposé par la résidence.",
+        text: "Paris publie une exigence de trois relevés mensuels, chacun montrant au moins 15 000 euros disponibles et non bloqués. Des justificatifs complémentaires peuvent être demandés lors de l'examen du dossier. Pour un autre poste, vérifiez sa propre liste au lieu de lui appliquer automatiquement les exigences parisiennes.",
       },
     },
     {
@@ -128,7 +128,7 @@ const ambassades = [
     ville: 'Paris',
     pays: '🇫🇷 France',
     delai: '3 mois',
-    traduction: 'Assermentée obligatoire',
+    traduction: 'Pas d’obligation générale publiée ; à vérifier selon les pièces',
     traitement: '3–4 semaines',
     acces: 'Français et résidents en France',
     accesColor: 'text-emerald-400',
@@ -210,7 +210,7 @@ export default function BlogArticleDTV() {
         </h1>
 
         <p className="text-base text-gray-500 mt-4">
-          Lecture : 8 min · Mis à jour : 8 août 2026 · Par{' '}
+          Lecture : 8 min · Mis à jour : 22 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="fonds-bancaires-visa-dtv" variant="entete" />
@@ -226,11 +226,11 @@ export default function BlogArticleDTV() {
         <p className="text-sm text-gray-300 leading-relaxed">
           Cet article compare plusieurs postes consulaires, dont Vientiane et Kuala Lumpur. Depuis le{' '}
           <strong className="text-white">31 août 2026</strong>, la demande doit être déposée auprès du
-          poste dont vous relevez par votre nationalité ou votre résidence légale, et un extrait de
-          casier judiciaire de moins de six mois est exigé. Pour un Français sans titre de séjour à
+          poste dont vous relevez par votre nationalité ou votre résidence légale. Paris demande un
+          casier judiciaire vierge de moins de trois mois. Pour un Français sans titre de séjour à
           l&apos;étranger, cela signifie Paris.{' '}
           <strong className="text-white">
-            Le montant de 500 000 THB et les règles d&apos;ancienneté du solde, eux, ne changent pas.
+            À Paris, la liste publiée exige 15 000 € disponibles sur chacun des trois derniers relevés mensuels.
           </strong>{' '}
           <LienArticle
             slug="dtv-nouvelles-regles-31-aout-2026"
@@ -340,30 +340,18 @@ export default function BlogArticleDTV() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
             </svg>
           </a>
-          , il vous faudra un historique bancaire irréprochable sur les{' '}
-          <strong className="text-white">3 derniers mois</strong>, et le solde ne doit à aucun
-          moment passer sous le seuil pendant ce trimestre. Attention : ce seuil reste exprimé en
-          bahts, jamais en euros. Un compte calibré au plus juste peut donc repasser sous la barre
-          sans que vous ayez touché à votre épargne, simplement parce que le cours a bougé — c&apos;est
-          la raison pour laquelle je recommande une marge, détaillée en fin d&apos;article.
+          , il vous faudra les relevés officiels des{' '}
+          <strong className="text-white">3 derniers mois</strong>, avec au moins <strong className="text-white">15 000 € disponibles et non bloqués pour chacun de ces mois</strong>. Paris publie son seuil directement en euros : il ne faut pas le recalculer à partir des 500 000 THB ni du cours du jour.
         </p>
         <p className="mb-5">
-          La difficulté parisienne est donc ailleurs, et elle se chiffre. D&apos;abord la{' '}
-          <strong className="text-white">traduction assermentée</strong>, obligatoire pour vos
-          documents français : comptez 150 à 300 € et plusieurs jours d&apos;attente. Ensuite le{' '}
-          <strong className="text-white">délai d&apos;instruction</strong> : l&apos;ambassade
-          annonce elle-même environ quatre semaines. Ces deux frictions étaient autrefois la
-          raison de déposer ailleurs. Elles ne sont plus arbitrables — elles sont à intégrer au
-          calendrier.
+          La liste DTV de Paris ne prévoit pas de traduction assermentée systématique de tous les documents français, ni de forfait de 150 à 300 €. Vérifiez les besoins pour vos pièces avant de payer une traduction. Pour le calendrier, l&apos;ambassade annonce environ quatre semaines d&apos;instruction, parfois davantage, et <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-teal-500 hover:underline">conseille un dépôt deux à trois mois avant le départ</a>.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-200 mt-6 mb-3">
           L&apos;Asie : fermée depuis le 31 août 2026
         </h3>
         <p className="mb-4">
-          Je recommandais alors cette stratégie, qui était pertinente : à
-          exigence bancaire identique, déposer au Laos, au Cambodge ou en Malaisie faisait gagner
-          la traduction assermentée et trois semaines d&apos;instruction.{' '}
+          Cet article évoquait auparavant un dépôt au Laos, au Cambodge ou en Malaisie pour des non-résidents.{' '}
           <strong className="text-white">Cette voie n&apos;existe plus.</strong> Depuis le 31 août
           2026, ces postes n&apos;acceptent que leurs propres ressortissants et les titulaires
           d&apos;une résidence légale dans le pays. Un séjour touristique au Laos ne vous y rattache
@@ -538,11 +526,7 @@ export default function BlogArticleDTV() {
           <p className="text-gray-400 text-sm mt-1">
             Je conseille aux personnes que j’accompagne de présenter un solde de{' '}
             <strong className="text-white">{MARGE_CONSEILLEE}</strong> plutôt que la stricte
-            contre-valeur des 500 000 THB, aujourd&apos;hui de <MontantFonds prefixe="" />. Le seuil
-            qui fait foi est celui en bahts, et le taux de change bouge en permanence : si le baht
-            se renforce, un compte à <MontantFonds prefixe="" /> repasse sous la barre sans que vous
-            ayez rien dépensé. Une marge vous met à l&apos;abri de ce basculement, et un solde
-            confortable est toujours mieux perçu qu&apos;un montant calculé au plus juste.
+            limite de <MontantFonds prefixe="" /> publiée par Paris. Cette marge est un conseil de prudence pour absorber d&apos;éventuels frais bancaires, pas une exigence consulaire supplémentaire ni une garantie d&apos;acceptation. Le seuil parisien est fixé en euros : il ne varie pas avec le cours du baht.
           </p>
         </div>
       </section>
@@ -650,11 +634,7 @@ export default function BlogArticleDTV() {
         </div>
         <p className="mt-4 text-sm text-gray-400">
           Le montant de Kuala Lumpur est celui débité sur mon propre compte le 15 février 2026.
-          Il révélait déjà un fait contre-intuitif : à 347 €, la Malaisie coûtait quasiment aussi
-          cher que Paris. L&apos;économie d&apos;un dépôt en Asie ne s&apos;est jamais jouée sur les
-          frais consulaires, mais sur la traduction assermentée évitée et sur trois semaines de
-          délai gagnées. Ces deux avantages ont disparu avec l&apos;accès au poste ; les tarifs
-          ci-dessus sont conservés à titre de repère pour les résidents de ces pays.
+          À 347 €, ce paiement était proche des frais de Paris. Ce montant historique ne permet pas de déduire un tarif actuel, une économie de traduction ou un délai garanti. Les résidents relevant d&apos;un autre poste doivent vérifier les frais et les pièces publiés par celui-ci.
         </p>
       </section>
 

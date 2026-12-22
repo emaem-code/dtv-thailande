@@ -57,7 +57,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-10",
-  "dateModified": "2026-06-10"
+  "dateModified": "2026-12-22"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -570,17 +570,10 @@ export default function BlogArticleSoftPower() {
         </div>
 
         <p className="mb-4">
-          La bonne nouvelle, c&apos;est que <strong>la voie Soft Power est celle qui souffre le moins
-          de ce changement</strong>. Ce qui rendait Paris coûteux, c&apos;était le volume à faire
-          traduire ; or un dossier Soft Power est précisément celui qui en a le moins.
+          <strong>Workcation et Soft Power demandent des justificatifs différents.</strong> Il faut choisir la voie correspondant à votre activité réelle, sans supposer qu&apos;elle évite automatiquement des traductions.
         </p>
         <p className="mb-4">
-          Un dossier télétravail doit produire tout le bloc revenus — avis SIRENE, attestations
-          URSSAF, avis d&apos;imposition, lettre d&apos;activité — soit une douzaine de pages à
-          traduire. Le dossier Soft Power, lui, n&apos;exige aucune preuve de revenus : la lettre de
-          l&apos;école arrive déjà rédigée en anglais, et il ne reste que le casier judiciaire et un
-          acte d&apos;état civil. Trois à quatre pages.
-
+          Pour la voie Soft Power, la <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-orange-500 hover:underline">liste de Paris</a> demande les justificatifs de l&apos;organisme et de l&apos;activité, avec les pièces communes du DTV. Elle ne permet pas de fixer un nombre systématique de pages à traduire. Les besoins et le coût des traductions dépendent des documents et des consignes du poste, pas d&apos;un forfait obligatoire appliqué à tous les dossiers.
         </p>
 
         <figure className="my-8">

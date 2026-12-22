@@ -56,7 +56,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-07-21",
-  "dateModified": "2026-07-21"
+  "dateModified": "2026-12-22"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -159,7 +159,7 @@ export default function BlogArticlePaiements() {
         </h1>
 
         <p className="text-base text-gray-500 mt-4">
-          Mis à jour en 2026 · Lecture : 10 min · Par{' '}
+          Mis à jour : 22 décembre 2026 · Lecture : 10 min · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="paiement-thailande-sans-compte-bancaire-visa-dtv" variant="entete" />
@@ -283,7 +283,7 @@ export default function BlogArticlePaiements() {
           </li>
           <li className="flex items-start gap-3 text-sm text-gray-400">
             <span className="text-teal-400 mt-0.5 flex-none">→</span>
-            <strong>Cadre légal :</strong> Vous pouvez transporter légalement jusqu'à l'équivalent de 20 000 USD (environ 18 000€) sans déclaration douanière. Au-delà, la déclaration est obligatoire. À l'inverse, l'immigration peut exiger un <Link href="/blog/20000-thb-immigration-thailande-regle-especes" className="text-teal-400 hover:underline font-medium">minimum de 20 000 THB en espèces à l'entrée</Link>.
+            <span><strong>Déclaration à la douane thaïlandaise :</strong> Les billets en devises étrangères doivent être déclarés à l'entrée comme à la sortie lorsque leur valeur totale dépasse l'équivalent de <strong>15 000 USD</strong>. C'est un seuil de déclaration, pas une interdiction de transporter davantage. Cette règle est distincte du <Link href="/blog/20000-thb-immigration-thailande-regle-especes" className="text-teal-400 hover:underline font-medium">minimum de 20 000 THB en espèces que peut demander l'immigration à l'entrée</Link>. Les obligations du pays de départ restent applicables. Source : <a href="https://www.bot.or.th/en/our-roles/financial-markets/foreign-exchange-regulations/exchange-control-regulation.html" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:underline">Banque de Thaïlande — transport de billets</a>.</span>
           </li>
           <li className="flex items-start gap-3 text-sm text-gray-400">
             <span className="text-teal-400 mt-0.5 flex-none">→</span>

@@ -15,14 +15,14 @@ const breadcrumbSchema = createBreadcrumbSchema(getBlogPost('visa-dtv-freelance-
 export const metadata: Metadata = {
   title: "Visa DTV Freelance : dossier sans fiche de paie",
   description:
-    "Comment obtenir le Visa DTV Thaïlande quand on est auto-entrepreneur ou freelance ? Kbis, URSSAF, portfolio : le guide complet pour monter un dossier consulaire béton sans fiche de paie classique.",
+    "Visa DTV à Paris pour les freelances : portfolio, lettre en français et en anglais, avis SIRENE, facture récente et preuve de paiement. Préparer les justificatifs adaptés.",
   alternates: {
     canonical: 'https://dtv-thailande.fr/blog/visa-dtv-freelance-auto-entrepreneur', // <-- AJOUT DU CANONICAL ICI
   },
   openGraph: {
     title: "Visa DTV Freelance : dossier sans fiche de paie",
     description:
-      "Le guide complet pour les indépendants français : transformer votre Kbis et attestations URSSAF en dossier DTV irréfutable.",
+      "Freelances et auto-entrepreneurs : les justificatifs publiés par Paris, les traductions à vérifier et le calendrier conseillé pour déposer un dossier DTV.",
     url: "https://dtv-thailande.fr/blog/visa-dtv-freelance-auto-entrepreneur",
     siteName: "DTV Thaïlande",
     locale: "fr_FR",
@@ -42,7 +42,7 @@ const articleSchema = {
   },
   "headline": "Visa DTV Freelance & Auto-Entrepreneur : Dossier Sans Fiche de Paie (2026)",
   "description":
-    "Comment obtenir le Visa DTV Thaïlande quand on est auto-entrepreneur ou freelance ? Kbis, URSSAF, portfolio : le guide complet.",
+    "Visa DTV freelance à Paris : portfolio, lettre bilingue, avis SIRENE, facture et preuve de paiement, selon la liste officielle.",
   "image": "https://dtv-thailande.fr/images/blog/visa-dtv-freelance-auto-entrepreneur.jpg",
   "author": {
     "@type": "Person",
@@ -59,7 +59,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-06-10",
-  "dateModified": "2026-09-02",
+  "dateModified": "2026-12-22",
 };
 
 // ─── SCHEMA FAQ ───────────────────────────────────────────────────────────────
@@ -72,7 +72,7 @@ const faqSchema = {
       "name": "Un auto-entrepreneur peut-il obtenir le Visa DTV sans fiche de paie ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. L'ambassade thaïlandaise accepte les documents alternatifs aux fiches de paie classiques : extrait Kbis ou avis de situation SIRENE, attestations de chiffre d'affaires URSSAF sur 6 mois, relevés bancaires personnels et portfolio de missions. Le tout doit former un dossier cohérent et chronologiquement irréfutable."
+        "text": "Paris prévoit un portfolio professionnel pour les freelances. Pour les auto-entrepreneurs français, la liste précise une lettre en français et en anglais expliquant l'activité à distance, les sources de revenus et le site ou profil professionnel, fusionnée avec l'avis SIRENE, une facture de moins de trois mois et la preuve du paiement correspondant. Deux trimestres URSSAF ne figurent pas parmi les pièces imposées par cette liste. Les autres justificatifs DTV restent nécessaires."
       }
     },
     {
@@ -88,7 +88,7 @@ const faqSchema = {
       "name": "Faut-il faire traduire ses documents URSSAF et Kbis pour l'ambassade ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, pour un dépôt à Paris — et depuis le 31 août 2026, un freelance français n'a plus d'autre poste possible s'il ne réside pas légalement à l'étranger. La traduction assermentée y est exigée : comptez 150 à 300 € et plusieurs jours. Les postes asiatiques, où les documents en français passaient souvent, sont désormais réservés aux résidents de ces pays. Je gère ces traductions dans le cadre de l'accompagnement."
+        "text": "La liste DTV de Paris demande une lettre en français et en anglais pour les auto-entrepreneurs. Elle n'impose pas une traduction assermentée systématique de toutes les pièces françaises, ni un forfait de 150 à 300 euros. Les besoins de traduction sont à vérifier pour les documents présentés et toute demande complémentaire du poste. Leur coût dépend des pièces effectivement à traduire."
       }
     },
     {
@@ -96,7 +96,7 @@ const faqSchema = {
       "name": "Mon chiffre d'affaires est irrégulier d'un mois à l'autre. Est-ce rédhibitoire ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non, à condition que la moyenne sur 6 mois soit cohérente et que votre solde bancaire ne soit jamais descendu sous l'équivalent de 500 000 THB sur la période. L'irrégularité des revenus freelance est connue des consulats. Ce qui compte, c'est la tendance globale et la solidité du solde bancaire personnel."
+        "text": "La liste DTV de Paris ne fixe pas de moyenne de chiffre d'affaires sur six mois. Elle demande les justificatifs professionnels correspondant au statut et, séparément, des relevés officiels montrant au moins 15 000 euros disponibles pour chacun des trois derniers mois. L'examen du dossier reste à la discrétion de l'ambassade."
       }
     },
     {
@@ -108,11 +108,6 @@ const faqSchema = {
       }
     }
   ]
-};
-
-// Ton personnel à l’écran ; le texte JSON-LD existant reste inchangé.
-const reponsesAffichees: Record<string, string> = {
-  "Faut-il faire traduire ses documents URSSAF et Kbis pour l'ambassade ?": "Oui, pour un dépôt à Paris — et depuis le 31 août 2026, un freelance français n'a plus d'autre poste possible s'il ne réside pas légalement à l'étranger. La traduction assermentée y est exigée : comptez 150 à 300 € et plusieurs jours. Les postes asiatiques, où les documents en français passaient souvent, sont désormais réservés aux résidents de ces pays. Je gère ces traductions dans le cadre de l’accompagnement.",
 };
 
 export default function ArticleFreelanceDTV() {
@@ -142,7 +137,7 @@ export default function ArticleFreelanceDTV() {
           <strong>Obtenir le Visa DTV quand on est freelance ou auto-entrepreneur</strong> nécessite une préparation minutieuse. Vous êtes indépendant, micro-entrepreneur ou en portage salarial et vous rêvez de vous installer en Thaïlande ? L’absence de fiche de paie classique n’est pas une fatalité — c’est un dossier consulaire à construire différemment.
         </p>
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 11 min · Mis à jour : 8 août 2026 · Par{" "}
+          Lecture : 11 min · Mis à jour : 22 décembre 2026 · Par{" "}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="visa-dtv-freelance-auto-entrepreneur" variant="entete" />
@@ -158,8 +153,8 @@ export default function ArticleFreelanceDTV() {
         <p className="text-sm text-gray-300 leading-relaxed">
           Cet article recommande par endroits un dépôt à Vientiane ou Kuala Lumpur. Depuis le{' '}
           <strong className="text-white">31 août 2026</strong>, ces postes n&apos;acceptent plus que
-          leurs ressortissants et leurs résidents légaux, et un extrait de casier judiciaire de moins
-          de six mois est désormais exigé partout. Un auto-entrepreneur français sans titre de séjour
+          leurs ressortissants et leurs résidents légaux. À Paris, la liste DTV demande un casier judiciaire vierge de moins
+          de trois mois. Un auto-entrepreneur français sans titre de séjour
           à l&apos;étranger dépose donc à Paris.{' '}
           <strong className="text-white">
             Les exigences de fond sur le dossier freelance — factures, contrats, régularité des
@@ -196,10 +191,10 @@ export default function ArticleFreelanceDTV() {
         <ul className="space-y-3">
           {[
             ["#pourquoi-freelance-refuse", "1. Pourquoi les freelances sont refusés (et comment l'éviter)"],
-            ["#documents-alternatifs", "2. Les 6 documents qui remplacent la fiche de paie"],
+            ["#documents-alternatifs", "2. Les justificatifs publiés par Paris"],
             ["#cas-micro-entreprise", "3. Cas concret : dossier micro-entreprise étape par étape"],
             ["#cas-portage-salarial", "4. Cas concret : dossier portage salarial et SASU"],
-            ["#traductions-assermentees", "5. Traductions assermentées : quand et pourquoi"],
+            ["#traductions-assermentees", "5. Langues et traductions : vérifier les besoins"],
             ["#strategie-ambassade", "6. Quelle ambassade choisir selon votre profil"],
             ["#delais-preparation", "7. Quel délai pour préparer son dossier freelance avant de partir ?"],
           ].map(([href, label]) => (
@@ -280,12 +275,10 @@ export default function ArticleFreelanceDTV() {
       {/* ── SECTION 2 ── */}
       <section className="mb-14" id="documents-alternatifs">
         <h2 className="text-2xl font-bold text-white mb-5 scroll-mt-24">
-          2. Les 6 documents qui remplacent la fiche de paie
+          2. Les justificatifs publiés par Paris
         </h2>
         <p className="mb-6">
-          Voici les pièces que je réunis systématiquement avec
-          les freelances que j’accompagne. Chaque document joue un rôle précis dans la
-          narration administrative.
+          La <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:underline">liste officielle DTV de Paris</a> distingue le portfolio professionnel des freelances et les pièces propres aux auto-entrepreneurs français. Voici les principaux justificatifs ; le passeport, la photo et le casier judiciaire demandés dans la liste complète restent nécessaires. Les attestations URSSAF peuvent documenter votre situation, mais la liste ne fixe pas deux trimestres obligatoires.
         </p>
         <figure className="my-8">
           <Image
@@ -296,7 +289,7 @@ export default function ArticleFreelanceDTV() {
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            Six pièces remplacent la fiche de paie. Prises isolément elles ne prouvent rien — c&apos;est leur cohérence d&apos;ensemble que l&apos;officier consulaire évalue.
+            Les justificatifs doivent décrire l&apos;activité réelle. La liste officielle distingue les pièces professionnelles, la résidence et les fonds disponibles.
           </figcaption>
         </figure>
 
@@ -305,10 +298,10 @@ export default function ArticleFreelanceDTV() {
               <div className="flex items-start gap-4">
                 <span className="text-2xl font-black text-purple-400 flex-shrink-0">01</span>
                 <div>
-                  <p className="text-white font-bold mb-1">Avis de situation SIRENE ou extrait Kbis</p>
+                  <p className="text-white font-bold mb-1">Avis de situation SIRENE de l'INSEE</p>
                   <p className="text-xs font-semibold mb-2 text-purple-400">→ Preuve d'existence légale de votre activité</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    L’équivalent de votre ’acte de naissance’ professionnel. Il prouve que vous exercez une activité déclarée, enregistrée et légale en France. Pour une micro-entreprise, l’avis de situation SIRENE (gratuit sur insee.fr) suffit. Pour une société, fournissez un Kbis de moins de 3 mois.
+                    C'est la pièce d'immatriculation citée par Paris pour les auto-entrepreneurs. Elle est à joindre à la lettre bilingue, à la facture récente et à sa preuve de paiement, dans le même fichier. Pour une activité exercée sous un autre statut, vérifiez les pièces adaptées à ce statut.
                   </p>
                 </div>
               </div>
@@ -318,10 +311,10 @@ export default function ArticleFreelanceDTV() {
               <div className="flex items-start gap-4">
                 <span className="text-2xl font-black text-purple-400 flex-shrink-0">02</span>
                 <div>
-                  <p className="text-white font-bold mb-1">Attestations de chiffre d'affaires URSSAF</p>
-                  <p className="text-xs font-semibold mb-2 text-purple-400">→ Preuve de revenus réguliers sur 6 mois</p>
+                  <p className="text-white font-bold mb-1">Facture récente et preuve de paiement</p>
+                  <p className="text-xs font-semibold mb-2 text-purple-400">→ Relier une prestation à son règlement</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    Téléchargeables directement depuis le <a href="https://www.autoentrepreneur.urssaf.fr" target="_blank" rel="noopener noreferrer" className="text-purple-300 hover:underline font-medium">portail officiel de l'URSSAF</a>. Ces attestations trimestrielles sont officielles, tamponnées et montrent l’évolution de votre CA. Fournissez les deux derniers trimestres pour couvrir 6 mois d’activité.
+                    Paris demande une facture datant de moins de trois mois et la preuve du virement correspondant sur votre compte. Vérifiez que le rapprochement entre la facture et le paiement est lisible. Deux trimestres de déclarations URSSAF ne remplacent pas ces pièces dans la liste publiée.
                   </p>
                 </div>
               </div>
@@ -331,10 +324,10 @@ export default function ArticleFreelanceDTV() {
               <div className="flex items-start gap-4">
                 <span className="text-2xl font-black text-emerald-400 flex-shrink-0">03</span>
                 <div>
-                  <p className="text-white font-bold mb-1">Relevés bancaires personnels (3 à 6 mois)</p>
-                  <p className="text-xs font-semibold mb-2 text-emerald-400">→ Preuve de la solvabilité des 500 000 THB</p>
+                  <p className="text-white font-bold mb-1">Relevés bancaires officiels des trois derniers mois</p>
+                  <p className="text-xs font-semibold mb-2 text-emerald-400">→ Le seuil publié à Paris : 15 000 € disponibles</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    C’est la pièce maîtresse. Pour un dépôt à Paris, le solde de votre compte personnel doit se maintenir à <MontantFonds /> par personne sur la période demandée — le montant que le poste publie en euros, et non la contre-valeur des 500 000 THB de la règle nationale, qui est plus basse. Revolut et Boursorama sont acceptés à condition de fournir des relevés PDF officiels avec IBAN.
+                    Pour un dépôt à Paris, chaque relevé mensuel des trois derniers mois doit justifier d'au moins <MontantFonds /> disponibles et non bloqués. Le poste publie ce seuil en euros : il ne résulte pas d'une conversion des 500 000 THB. Les preuves de revenus professionnels ne remplacent pas ces relevés.
                   </p>
                 </div>
               </div>
@@ -347,7 +340,7 @@ export default function ArticleFreelanceDTV() {
                   <p className="text-white font-bold mb-1">Portfolio de missions ou contrats clients</p>
                   <p className="text-xs font-semibold mb-2 text-purple-400">→ Preuve de la nature 'remote' de votre activité</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    L’ambassade doit comprendre que vous travaillez pour des clients non-thaïlandais depuis n’importe où dans le monde. Un PDF propre listant vos 3 à 5 derniers projets (nom du client, pays, nature de la mission, montant) suffit. Les contrats ou bons de commande sont un plus.
+                    Le portfolio doit présenter votre activité professionnelle à distance. Pour l'auto-entrepreneur, la lettre doit aussi renvoyer vers le site ou la plateforme utilisés, avec un profil montrant nom, prénom et photo. Présenter des missions et des contrats peut aider à expliquer votre activité, sans garantir l'acceptation du dossier.
                   </p>
                 </div>
               </div>
@@ -357,10 +350,10 @@ export default function ArticleFreelanceDTV() {
               <div className="flex items-start gap-4">
                 <span className="text-2xl font-black text-purple-400 flex-shrink-0">05</span>
                 <div>
-                  <p className="text-white font-bold mb-1">Lettre de motivation consulaire personnalisée</p>
+                  <p className="text-white font-bold mb-1">Lettre d'activité en français et en anglais</p>
                   <p className="text-xs font-semibold mb-2 text-purple-400">→ La pièce qui donne du sens à tout le reste</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    Un document d’une page, rédigé en anglais, qui explique votre statut, votre mode de travail, vos revenus moyens et votre projet en Thaïlande. C’est vous qui parlez à l’officier avant même qu’il ouvre votre dossier. Cette lettre structure son interprétation de toutes les autres pièces.
+                    Pour les auto-entrepreneurs, Paris demande les deux langues. Expliquez votre travail à distance, vos sources de revenus et leurs moyens de paiement, puis indiquez l'URL de votre site ou de votre profil de freelance. Fusionnez cette lettre avec l'avis SIRENE, la facture et la preuve du virement.
                   </p>
                 </div>
               </div>
@@ -373,7 +366,7 @@ export default function ArticleFreelanceDTV() {
                   <p className="text-white font-bold mb-1">Justificatif de domicile fiscal français</p>
                   <p className="text-xs font-semibold mb-2 text-gray-400">→ Preuve de votre centre de vie actuel</p>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    Votre dernier avis d’imposition ou une quittance de loyer récente. L’ambassade doit savoir d’où vous venez. Ce document complète la cohérence géographique de votre dossier.
+                    Paris cite la déclaration d'impôt la plus récente comme preuve de résidence. Une quittance de loyer n'est pas présentée comme un remplacement automatique dans cette liste. Si vous ne disposez pas de la pièce demandée, faites confirmer par le poste ce qui peut être accepté dans votre situation.
                   </p>
                 </div>
               </div>
@@ -393,7 +386,7 @@ export default function ArticleFreelanceDTV() {
           </strong>
           , basé à Lyon, avec un CA mensuel moyen de 4 500 € et un solde
           bancaire personnel de 15 000 €. Profil typique, potentiellement
-          refusé si le dossier est mal monté.
+          refusé si le dossier est mal monté. Ce cas historique concerne un dépôt à Vientiane avant le 31 août 2026 : les pièces ci-dessous ne constituent pas la liste actuelle de Paris. Pour Paris, utilisez les exigences détaillées dans la section précédente.
         </p>
 
         <div className="bg-[#111111] border border-white/5 rounded-2xl overflow-hidden mt-6 mb-6">
@@ -496,9 +489,7 @@ export default function ArticleFreelanceDTV() {
               ✅ La bonne stratégie
             </p>
             <p className="text-gray-400 text-sm">
-              Se verser une rémunération régulière depuis 6 mois + présenter
-              les relevés du compte personnel + bulletins de salaire de
-              dirigeant.
+              Distinguer les fonds personnels de ceux de la société et présenter les justificatifs adaptés à votre activité. La liste de Paris ne fixe pas six mois de rémunération : elle demande trois mois de relevés pour la preuve de fonds et les pièces professionnelles correspondant au statut.
             </p>
           </div>
         </div>
@@ -507,15 +498,10 @@ export default function ArticleFreelanceDTV() {
       {/* ── SECTION 5 ── */}
       <section className="mb-14" id="traductions-assermentees">
         <h2 className="text-2xl font-bold text-white mb-5 scroll-mt-24">
-          5. Traductions assermentées : quand et pourquoi
+          5. Langues et traductions : vérifier les besoins
         </h2>
         <p className="mb-4">
-          Tous vos documents administratifs français (URSSAF, Kbis, avis
-          d’imposition) sont en français. La traduction dépendait autrefois de
-          l’ambassade choisie — depuis le 31 août 2026, ce choix n’existe plus
-          pour un freelance français : c’est Paris, et Paris exige la traduction
-          assermentée. Le tableau ci-dessous n’a donc plus valeur d’arbitrage,
-          seulement de repère pour les résidents des pays concernés.
+          La liste DTV de Paris précise les deux langues de la lettre d'activité des auto-entrepreneurs : français et anglais. Elle ne permet pas d'affirmer que toutes les pièces françaises doivent systématiquement être traduites par un traducteur assermenté. Vérifiez les consignes propres aux documents et les éventuelles demandes complémentaires avant de commander une traduction.
         </p>
         <figure className="my-8">
           <Image
@@ -526,7 +512,7 @@ export default function ArticleFreelanceDTV() {
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            Paris exige la traduction assermentée : 150 à 300 € et plusieurs jours. Ce coût, autrefois évitable en déposant en Asie, est devenu incontournable.
+            Le besoin et le coût d&apos;une traduction dépendent des pièces demandées. Il n&apos;existe pas de forfait consulaire obligatoire de 150 à 300 € dans la liste DTV de Paris.
           </figcaption>
         </figure>
 
@@ -535,22 +521,21 @@ export default function ArticleFreelanceDTV() {
             <thead>
               <tr className="border-b border-white/10">
                 <th className="text-left py-3 px-4 text-gray-500 font-semibold">
-                  Ambassade
+                  Pièce à Paris
                 </th>
                 <th className="text-left py-3 px-4 text-gray-500 font-semibold">
-                  Traduction exigée
+                  Consigne publiée
                 </th>
                 <th className="text-left py-3 px-4 text-gray-500 font-semibold">
-                  Coût estimé
+                  À prévoir
                 </th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/5">
               {[
-                ["Paris 🇫🇷", "Assermentée obligatoire", "150–300 €"],
-                ["Vientiane 🇱🇦 — résidents du Laos", "Souvent accepté en FR", "0 €"],
-                ["Kuala Lumpur 🇲🇾 — résidents de Malaisie", "Recommandée EN", "80–150 €"],
-                ["Phnom Penh 🇰🇭 — résidents du Cambodge", "Recommandée EN", "80–150 €"],
+                ["Lettre d'activité de l'auto-entrepreneur", "Français et anglais", "Les deux versions"],
+                ["Autres justificatifs français", "Pas de traduction assermentée générale indiquée dans la liste DTV", "Vérification selon les pièces et les demandes du poste"],
+                ["Traduction demandée en complément", "Suivre les instructions du poste", "Chiffrage selon les pièces concernées"],
               ].map(([amb, trad, cout]) => (
                 <tr key={amb}>
                   <td className="py-3 px-4 text-white">{amb}</td>
@@ -564,7 +549,7 @@ export default function ArticleFreelanceDTV() {
           </table>
         </div>
         <p className="text-gray-500 text-xs mt-3">
-          * Données terrain 2025–2026. Les pratiques consulaires évoluent.
+          Source : <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:underline">liste DTV de l'ambassade de Paris</a>, vérifiée le 22 décembre 2026. L'absence d'une obligation générale ne garantit pas qu'aucune traduction ne sera demandée dans votre dossier.
         </p>
       </section>
 
@@ -586,7 +571,7 @@ export default function ArticleFreelanceDTV() {
               profil: "Micro-entrepreneur avec CA régulier + 15 000 € en banque par personne",
               reco: "Paris — le profil le plus simple à défendre",
               pourquoi:
-                "3 mois d'historique suffisent et votre régularité de chiffre d'affaires parle d'elle-même. Prévoyez la traduction assermentée et quatre semaines d'instruction, et déposez sans inquiétude.",
+                "Préparez les justificatifs professionnels publiés et les trois relevés mensuels au seuil de 15 000 euros. Paris conseille un dépôt deux à trois mois avant le départ ; l'instruction prend environ quatre semaines, parfois davantage.",
               color: "border-emerald-500/30",
               badge: "bg-emerald-500/10 text-emerald-400",
             },
@@ -645,28 +630,28 @@ export default function ArticleFreelanceDTV() {
           7. Quel délai pour préparer son dossier freelance avant de partir ?
         </h2>
         <p className="mb-4">
-          L'erreur majeure des freelances est de s'y prendre trop tard, en pensant qu'un simple téléchargement de Kbis la veille du départ suffit. La construction d'une narration financière cohérente exige du temps pour asseoir la légitimité de vos documents. Voici les délais incompressibles selon votre statut :
+          Paris <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:underline">conseille de déposer deux à trois mois avant le départ</a>. C'est une marge de préparation et de traitement, pas un délai de délivrance garanti. L'instruction est annoncée à environ quatre semaines et peut durer davantage.
         </p>
         <ul className="space-y-4 mb-4">
           <li className="flex gap-4 p-4 border border-white/5 rounded-xl bg-[#111111]">
             <span className="text-xl">⏱️</span>
             <div>
-              <strong className="text-white block mb-1">Portage Salarial : 1 à 2 mois</strong>
-              <span className="text-sm text-gray-400">C'est le profil le plus rapide. Le temps d'obtenir les derniers bulletins de salaire consolidés et la lettre de votre entreprise de portage confirmant le travail à distance.</span>
+              <strong className="text-white block mb-1">Salarié ou portage : réunir les pièces de l'employeur</strong>
+              <span className="text-sm text-gray-400">La liste de Paris demande un contrat ou une attestation précisant l'emploi, la possibilité de travailler à distance et la rémunération pendant le séjour, avec le registre de commerce de l'entreprise et le dernier bulletin de paie.</span>
             </div>
           </li>
           <li className="flex gap-4 p-4 border border-purple-500/20 rounded-xl bg-purple-500/5">
             <span className="text-xl">📅</span>
             <div>
-              <strong className="text-white block mb-1">Micro-entrepreneur (Auto-entrepreneur) : 3 à 4 mois minimum</strong>
-              <span className="text-sm text-gray-400">L'ambassade exige de voir la stabilité de vos revenus. Il faut générer au moins deux déclarations trimestrielles URSSAF ou 3 à 6 mois de déclarations mensuelles pour prouver que l'activité est pérenne et non artificielle.</span>
+              <strong className="text-white block mb-1">Auto-entrepreneur : préparer la lettre et ses justificatifs</strong>
+              <span className="text-sm text-gray-400">La liste ne fixe pas deux trimestres URSSAF à attendre. Réunissez la lettre en français et en anglais, l'avis SIRENE, la facture de moins de trois mois et la preuve du paiement correspondant.</span>
             </div>
           </li>
           <li className="flex gap-4 p-4 border border-red-500/20 rounded-xl bg-red-500/5">
             <span className="text-xl">🗓️</span>
             <div>
-              <strong className="text-white block mb-1">Dirigeant de SASU / EURL : 6 mois (Phase critique)</strong>
-              <span className="text-sm text-gray-400">Si vous ne vous versiez pas de rémunération régulière (ou si tout était laissé sur le compte pro), il faut initier des virements constants vers votre compte personnel pendant un semestre entier pour bâtir l'historique exigé par les consulats avant de soumettre la demande.</span>
+              <strong className="text-white block mb-1">Autre statut : faire préciser les pièces adaptées</strong>
+              <span className="text-sm text-gray-400">Ne transposez pas automatiquement les pièces d'une micro-entreprise à une société. Vérifiez les justificatifs professionnels correspondant à votre statut. La liste DTV de Paris ne publie pas d'historique de rémunération obligatoire de six mois pour les dirigeants.</span>
             </div>
           </li>
         </ul>
@@ -750,7 +735,7 @@ export default function ArticleFreelanceDTV() {
               </summary>
               <div className="px-5 py-4 bg-[#0d0d0d] border-t border-gray-800">
                 <p className="text-gray-400 text-sm leading-relaxed">
-                  {reponsesAffichees[item.name] ?? item.acceptedAnswer.text}
+                  {item.acceptedAnswer.text}
                 </p>
               </div>
             </details>

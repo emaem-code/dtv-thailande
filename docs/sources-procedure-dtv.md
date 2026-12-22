@@ -47,3 +47,45 @@ https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necess
 - Point 5 : « Casier judiciaire vierge datant moins de 3 mois ». Cette durée est celle de Paris et n'est pas présentée comme une règle universelle.
 
 Application : réponse financière de `/faq` (texte visible et JSON-LD) ; quatre passages de l'article `dtv-nouvelles-regles-31-aout-2026`, dont sa FAQ commune au rendu et au JSON-LD ; description SEO de cet article. Les dates de modification éditoriale sont actualisées. Les autres affirmations de ces pages ne font pas partie de ce contrôle ciblé.
+
+## Contrôle du 22 décembre 2026 — signalements de Félix
+
+Sources officielles consultées le 22 décembre 2026. Corrections éditoriales sur `bac-a-sable`, sans modification des tarifs, du lecteur, des médias ni des règles du formulaire.
+
+### Billets en devises étrangères — entrée et sortie de Thaïlande
+
+Banque de Thaïlande, « Exchange Control Regulation », section 8, dernier paragraphe :
+https://www.bot.or.th/en/our-roles/financial-markets/foreign-exchange-regulations/exchange-control-regulation.html
+
+Le total des billets en devises étrangères doit être déclaré aux douanes lorsqu'il dépasse l'équivalent de 15 000 USD, à l'entrée comme à la sortie. Il s'agit d'un seuil de déclaration, distinct du justificatif de moyens de subsistance demandé par l'immigration. Ne pas le convertir en un seuil fixe en euros, ni écrire « dès 15 000 USD ».
+
+Application : articles `paiement-thailande-sans-compte-bancaire-visa-dtv` et `20000-thb-immigration-thailande-regle-especes`. Les 20 000 THB relatifs à l'immigration ne sont pas remplacés.
+
+### Familles, activité indépendante et pièces — poste de Paris
+
+Ambassade royale de Thaïlande à Paris, liste DTV, motifs 3 et pièces 3 à 6 :
+https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/
+
+- Paris accepte notamment le livret de famille pour établir le lien familial ; la liste ne publie pas de double légalisation systématique. Passeport et DTV du titulaire principal restent demandés.
+- Pour un enfant inscrit en école internationale, Paris indique le Non-immigrant ED à la place du DTV.
+- Auto-entrepreneur : lettre dans les deux langues (FR/EN), activité à distance, revenus et profil professionnel ; avis SIRENE, facture de moins de trois mois et paiement correspondant à joindre au même fichier. La liste n'impose pas deux trimestres URSSAF.
+- Pas d'obligation générale de traduction assermentée ni de forfait de 150–300 € dans cette liste. Cela ne dispense pas de respecter une demande complémentaire propre au dossier.
+- Les points 3, 4 et 5 demandent la déclaration d'impôt récente, 15 000 € disponibles sur chacun des trois relevés mensuels et un casier vierge de moins de trois mois.
+
+Application : article famille et FAQ/JSON-LD ; article freelance, FAQ/JSON-LD et description SEO ; répétitions de l'obligation de traduction dans les guides fonds bancaires, dépôt e-Visa et écoles Soft Power. Les anciennes mentions de conversion automatique du seuil parisien et de casier de six mois rencontrées dans ces passages ont aussi été corrigées. Le cas historique de Vientiane dans l'article freelance reste identifié comme historique, pas comme liste actuelle de Paris.
+
+### Légalisation, uniquement lorsqu'elle est requise
+
+Ambassade royale de Thaïlande à Paris, « Légalisation des documents pour les Français », sections 1 et 2 et exception territoriale :
+https://www.thaiembassy.fr/fr/service-consulaire/legalisation/legalisation-francais/
+
+L'autorité française préalable est la chambre ou le conseil des notaires compétent ; l'ambassade procède ensuite à la sur-légalisation. Les traductions et la vignette notariale suivent la procédure applicable. Le MEAE reste compétent pour les actes publics établis en Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna et dans les Terres australes et antarctiques françaises. Ce circuit n'est pas présenté comme obligatoire pour toute pièce d'un dossier DTV.
+
+### Calendrier conseillé à Paris
+
+Ambassade royale de Thaïlande à Paris, « Informations générales », section 4 :
+https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/
+
+La section 4.3 conseille de déposer deux à trois mois avant le départ. La section 4.1 annonce environ quatre semaines d'instruction, avec prolongation possible. Ce sont deux repères distincts, sans promesse de délivrance. Application : articles freelance et fonds bancaires.
+
+Ce contrôle ciblé ne valide pas les autres affirmations historiques, statistiques ou commerciales de ces guides.
