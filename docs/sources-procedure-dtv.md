@@ -89,3 +89,13 @@ https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/
 La section 4.3 conseille de déposer deux à trois mois avant le départ. La section 4.1 annonce environ quatre semaines d'instruction, avec prolongation possible. Ce sont deux repères distincts, sans promesse de délivrance. Application : articles freelance et fonds bancaires.
 
 Ce contrôle ciblé ne valide pas les autres affirmations historiques, statistiques ou commerciales de ces guides.
+
+## Contrôle du 23 décembre 2026 — cohérence du guide famille
+
+Poste concerné : ambassade royale de Thaïlande à Paris. Source relue le 23 décembre 2026 :
+https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/
+
+- Point 4 : le seuil publié est de 15 000 euros sur chacun des trois derniers relevés mensuels ; le garant est réservé aux mineurs ou aux demandeurs DTV accompagnants. Le résumé de l'article utilise ce seuil parisien, sans conversion des bahts. La FAQ et le paragraphe sur les accompagnants distinguent l'absence d'activité propre de l'obligation de preuve financière, éventuellement fournie avec un garant.
+- Point 6.3 : page du passeport et visa DTV du titulaire principal, avec le justificatif familial. La liste ne propose pas un numéro de dossier comme remplacement du visa. Suppression de cette alternative non sourcée et des affirmations sur le dépôt simultané ; renvoi au poste pour organiser des demandes rapprochées.
+
+Application : `visa-dtv-couple-famille-pacs`, sa FAQ commune au rendu et au JSON-LD, son résumé dans le catalogue du blog et sa date de modification éditoriale. Aucun changement de calcul tarifaire ou de règle du formulaire.

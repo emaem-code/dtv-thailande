@@ -64,7 +64,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-06-17",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-23",
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -77,7 +77,7 @@ const faqSchema = {
       "name": "Existe-t-il un Visa DTV pour le conjoint accompagnant ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Sur le portail de l'e-Visa thaïlandais, le motif de séjour « Spouse and Children under 20 years of age of DTV visa holder » est prévu pour le conjoint marié et les enfants de moins de 20 ans. Chacun dépose sa propre demande et paie ses propres frais, mais l'accompagnant n'a pas à justifier d'une activité éligible — il s'appuie sur celle du titulaire principal — mais il doit bien justifier de ses propres fonds, comme tout demandeur : 15 000 € exigés par l'ambassade de Paris, sur chacun des trois derniers relevés mensuels."
+        "text": "Oui. Sur le portail de l'e-Visa thaïlandais, le motif de séjour « Spouse and Children under 20 years of age of DTV visa holder » est prévu pour le conjoint marié et les enfants de moins de 20 ans. Chacun dépose sa propre demande et paie ses propres frais. L'accompagnant n'a pas à justifier d'une activité éligible : il s'appuie sur celle du titulaire principal. La preuve financière reste nécessaire : Paris demande 15 000 € sur chacun des trois derniers relevés mensuels et autorise un garant pour les mineurs ou les demandeurs DTV accompagnants."
       }
     },
     {
@@ -210,15 +210,15 @@ export default function ArticleDtvFamille() {
           C&apos;est la nuance que tout le monde confond. Il n&apos;existe pas de formulaire « couple » ni de case « ajouter une personne à charge » : chaque membre de la famille crée sa propre demande, avec son propre passeport, et paie ses propres frais consulaires — environ 350 € par tête, sans exception pour les enfants.
         </p>
         <p className="mb-4">
-          Mais l&apos;accompagnant, lui, <strong>n&apos;a rien à prouver de son côté</strong> : ni activité éligible, ni contrat de télétravail, ni inscription dans une école, ni épargne personnelle. Son dossier s&apos;adosse à celui du titulaire principal.
+          L&apos;accompagnant <strong>n&apos;a pas à justifier de sa propre activité éligible</strong>. Il doit néanmoins fournir ses justificatifs personnels et financiers. Paris autorise un garant pour les mineurs ou les demandeurs DTV accompagnants : ne pas disposer d&apos;une épargne personnelle ne dispense donc pas de la preuve de fonds demandée par le poste.
         </p>
 
-        <h3 className="text-xl font-bold text-white mb-3 mt-8">L&apos;ordre de dépôt, qui n&apos;est pas facultatif</h3>
+        <h3 className="text-xl font-bold text-white mb-3 mt-8">Le visa du titulaire principal à joindre</h3>
         <p className="mb-4">
-          Le dossier de l&apos;accompagnant se réfère à celui du titulaire. Il faut donc déposer d&apos;abord la demande principale, récupérer son numéro de suivi — ou mieux, attendre son approbation — puis seulement créer les dossiers du conjoint et des enfants.
+          Pour le conjoint ou l&apos;enfant accompagnant, la <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">liste officielle de Paris</a> demande la page de passeport et le visa DTV du titulaire principal, en plus de la preuve du lien familial.
         </p>
         <p className="mb-4">
-          Déposer les deux en même temps est possible dans certains cas, mais expose à un refus pour pièce manquante si le dossier principal n&apos;est pas encore référencé. C&apos;est l&apos;erreur d&apos;enchaînement la plus fréquente, et elle coûte les frais consulaires, qui ne sont pas remboursés.
+          La liste ne prévoit pas de remplacer ce visa par un simple numéro de dossier en cours. Si vous envisagez des demandes rapprochées, faites confirmer l&apos;organisation du dépôt par le poste avant de soumettre les dossiers des accompagnants.
         </p>
 
         <h3 className="text-xl font-bold text-white mb-3 mt-8">Ce que fournit l&apos;accompagnant</h3>
@@ -237,7 +237,7 @@ export default function ArticleDtvFamille() {
           </li>
           <li className="flex gap-3">
             <span className="text-fuchsia-500 flex-shrink-0">📌</span>
-            <span><strong className="text-white">Une copie du visa principal</strong>, ou son numéro de dossier si les demandes sont déposées de façon rapprochée.</span>
+            <span><strong className="text-white">La page de passeport et le visa DTV du titulaire principal</strong>, conformément à la liste de Paris.</span>
           </li>
         </ul>
 
