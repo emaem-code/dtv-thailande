@@ -63,7 +63,7 @@ const faqSchema = {
       name: 'Quelle est la validité exigée du casier judiciaire ?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Il doit avoir été émis dans les six mois précédant la soumission de la demande. Un document plus ancien entraîne le rejet du dossier. Demandez-le donc après avoir confirmé votre poste de dépôt, et non des mois à l'avance.",
+        text: "Pour une demande DTV déposée à Paris, l'ambassade exige un casier judiciaire vierge de moins de trois mois. Pour un autre poste, vérifiez sa liste officielle : cette durée ne doit pas être généralisée à tous les consulats. Demandez votre casier après avoir confirmé votre poste de dépôt, et non des mois à l'avance.",
       },
     },
     {
@@ -156,7 +156,7 @@ export default function ArticleNouvellesReglesDTV() {
         </h1>
 
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 13 min · Mis à jour : {post.date} · Par{' '}
+          Lecture : 13 min · Mis à jour : {new Date(post.modifiedAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="dtv-nouvelles-regles-31-aout-2026" variant="entete" />
@@ -286,9 +286,18 @@ export default function ArticleNouvellesReglesDTV() {
           lequel il dépose.
         </p>
         <p className="mb-6">
-          La contrainte technique la plus importante est sa fraîcheur : le document doit avoir été{' '}
-          <strong className="text-white">émis dans les six mois précédant le dépôt</strong>.
-          Confortable si vous anticipez, fatal si vous découvrez la règle le jour du dépôt.
+          La fraîcheur du document dépend du poste de dépôt. Pour une demande DTV à Paris,{' '}
+          <strong className="text-white">le casier judiciaire doit être vierge et dater de moins de trois mois</strong>,
+          comme le précise la{' '}
+          <a
+            href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-red-400 hover:text-red-300 underline transition-colors"
+          >
+            liste officielle de l&apos;ambassade de Paris
+          </a>.
+          Pour un autre poste, vérifiez la durée indiquée dans sa propre liste de pièces.{' '}
           L&apos;ambassade de Londres précise par ailleurs que{' '}
           <strong className="text-white">les enfants de moins de 16 ans en sont dispensés</strong> :
           ils s&apos;appuient sur le casier du titulaire principal.
@@ -630,8 +639,9 @@ export default function ArticleNouvellesReglesDTV() {
         </div>
 
         <p>
-          <strong className="text-white">La règle des six mois s&apos;applique dans tous les cas.</strong>{' '}
-          Un casier obtenu « au cas où » il y a huit mois est inutilisable. Le bon ordre est donc :
+          <strong className="text-white">À Paris, le casier judiciaire doit être vierge et dater de moins de trois mois.</strong>{' '}
+          Pour les autres postes, consultez leur liste officielle avant de commander le document.
+          Le bon ordre est donc :
           je confirme mon poste de dépôt, je demande mon casier, je constitue le reste du dossier, je
           dépose.
         </p>
@@ -877,7 +887,8 @@ export default function ArticleNouvellesReglesDTV() {
         <ul className="space-y-3 mb-6 pl-4 border-l-2 border-red-500/40 text-gray-400 text-sm">
           <li>
             <strong className="text-white">Deux changements, pas plus :</strong> dépôt depuis son pays
-            de nationalité ou de résidence légale, et casier judiciaire de moins de six mois.
+            de nationalité ou de résidence légale, et casier judiciaire exigé. À Paris, il doit être
+            vierge et dater de moins de trois mois ; pour un autre poste, vérifiez sa liste officielle.
           </li>
           <li>
             <strong className="text-white">

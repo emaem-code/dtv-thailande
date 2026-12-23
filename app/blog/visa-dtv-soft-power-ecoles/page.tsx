@@ -57,7 +57,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-10",
-  "dateModified": "2026-06-10"
+  "dateModified": "2026-12-23"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -570,17 +570,10 @@ export default function BlogArticleSoftPower() {
         </div>
 
         <p className="mb-4">
-          La bonne nouvelle, c&apos;est que <strong>la voie Soft Power est celle qui souffre le moins
-          de ce changement</strong>. Ce qui rendait Paris coûteux, c&apos;était le volume à faire
-          traduire ; or un dossier Soft Power est précisément celui qui en a le moins.
+          <strong>Workcation et Soft Power demandent des justificatifs différents.</strong> Il faut choisir la voie correspondant à votre activité réelle, sans supposer qu&apos;elle évite automatiquement des traductions.
         </p>
         <p className="mb-4">
-          Un dossier télétravail doit produire tout le bloc revenus — avis SIRENE, attestations
-          URSSAF, avis d&apos;imposition, lettre d&apos;activité — soit une douzaine de pages à
-          traduire. Le dossier Soft Power, lui, n&apos;exige aucune preuve de revenus : la lettre de
-          l&apos;école arrive déjà rédigée en anglais, et il ne reste que le casier judiciaire et un
-          acte d&apos;état civil. Trois à quatre pages.
-
+          Pour la voie Soft Power, la <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-orange-500 hover:underline">liste de Paris</a> demande les justificatifs de l&apos;organisme et de l&apos;activité, avec les pièces communes du DTV. Elle ne permet pas de fixer un nombre systématique de pages à traduire. Les besoins et le coût des traductions dépendent des documents et des consignes du poste, pas d&apos;un forfait obligatoire appliqué à tous les dossiers.
         </p>
 
         <figure className="my-8">
@@ -606,8 +599,8 @@ export default function BlogArticleSoftPower() {
           par l&apos;anticipation, pas par le contournement.</li>
           <li>Le dépôt se fait entièrement <strong>en ligne, par le portail e-Visa</strong> : aucun
           déplacement à Paris n&apos;est nécessaire, où que vous viviez en France.</li>
-          <li>La traduction est exigée, mais sur un volume réduit — c&apos;est l&apos;avantage
-          structurel de cette voie sur le dossier freelance.</li>
+          <li>Les traductions éventuelles dépendent des pièces et des consignes du poste.
+          La voie Soft Power ne garantit pas un volume réduit ni une dispense.</li>
         </ul>
       </section>
 
@@ -632,14 +625,11 @@ export default function BlogArticleSoftPower() {
             Grille révisée le 2 septembre 2026
           </p>
           <p className="text-sm text-gray-300 leading-relaxed">
-            Depuis le 31 août, un demandeur français dépose obligatoirement à Paris, où les frais
-            consulaires sont plus élevés qu&apos;ils ne l&apos;étaient en Asie et où la traduction est
-          exigée.
-            La hausse est plus contenue sur la voie Soft Power que sur la voie freelance :{' '}
-            <strong className="text-white">
-              un dossier école ne comporte aucune preuve de revenus à faire traduire
-            </strong>
-            , et la lettre de l&apos;établissement arrive déjà en anglais.
+            La nationalité française ne suffit pas à déterminer le poste : les{' '}
+            <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-orange-500 hover:underline">conditions de résidence et de compétence territoriale</a>
+            {' '}doivent être vérifiées. Pour Paris, les frais consulaires DTV sont de 350 €.
+            Les traductions éventuelles sont évaluées selon les pièces du dossier ; leur coût
+            ne constitue pas un forfait imposé par l&apos;ambassade.
           </p>
         </div>
         <div className="bg-white/5 border border-white/10 rounded-xl p-5">

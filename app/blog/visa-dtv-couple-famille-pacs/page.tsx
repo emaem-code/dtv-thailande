@@ -64,7 +64,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-06-17",
-  "dateModified": "2026-10-08",
+  "dateModified": "2026-12-23",
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -77,7 +77,7 @@ const faqSchema = {
       "name": "Existe-t-il un Visa DTV pour le conjoint accompagnant ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Sur le portail de l'e-Visa thaïlandais, le motif de séjour « Spouse and Children under 20 years of age of DTV visa holder » est prévu pour le conjoint marié et les enfants de moins de 20 ans. Chacun dépose sa propre demande et paie ses propres frais, mais l'accompagnant n'a pas à justifier d'une activité éligible — il s'appuie sur celle du titulaire principal — mais il doit bien justifier de ses propres fonds, comme tout demandeur : 15 000 € exigés par l'ambassade de Paris, sur chacun des trois derniers relevés mensuels."
+        "text": "Oui. Sur le portail de l'e-Visa thaïlandais, le motif de séjour « Spouse and Children under 20 years of age of DTV visa holder » est prévu pour le conjoint marié et les enfants de moins de 20 ans. Chacun dépose sa propre demande et paie ses propres frais. L'accompagnant n'a pas à justifier d'une activité éligible : il s'appuie sur celle du titulaire principal. La preuve financière reste nécessaire : Paris demande 15 000 € sur chacun des trois derniers relevés mensuels et autorise un garant pour les mineurs ou les demandeurs DTV accompagnants."
       }
     },
     {
@@ -93,7 +93,7 @@ const faqSchema = {
       "name": "Un couple homosexuel peut-il faire une demande liée de Visa DTV ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, depuis l'entrée en vigueur de la Marriage Equality Act en janvier 2025, la Thaïlande reconnaît pleinement les mariages de même sexe. Ils bénéficient des mêmes droits consulaires que les couples hétérosexuels, à condition de fournir un acte de mariage traduit et légalisé."
+        "text": "Oui, depuis l'entrée en vigueur de la Marriage Equality Act en janvier 2025, la Thaïlande reconnaît les mariages de même sexe. Pour justifier le lien familial à Paris, la liste DTV accepte notamment l'acte de mariage ou le livret de famille. Les éventuelles demandes de traduction ou de légalisation sont à vérifier pour les documents présentés."
       }
     },
     {
@@ -106,10 +106,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "Faut-il apostiller les livrets de famille français ?",
+      "name": "Le livret de famille est-il accepté à Paris, et faut-il le légaliser ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La Thaïlande n'est pas signataire de la Convention de La Haye, l'apostille seule ne suffit donc pas. Les documents français doivent faire l'objet d'une double légalisation : d'abord par le Ministère des Affaires Étrangères en France, puis, après traduction certifiée, par l'Ambassade de Thaïlande."
+        "text": "Paris cite le livret de famille parmi les preuves du lien familial acceptées pour le DTV, avec les actes de mariage et de naissance. La liste DTV ne prévoit pas de légalisation systématique de ces pièces. Si une légalisation est demandée, la procédure publiée prévoit d'abord la chambre ou le conseil des notaires compétent, puis l'ambassade de Thaïlande, avec les traductions requises. Certains actes établis outre-mer relèvent encore du MEAE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel visa pour un enfant inscrit dans une école internationale ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour une demande à Paris, l'ambassade précise qu'un enfant inscrit dans une école internationale doit demander un visa Non-immigrant ED, et non un DTV accompagnant."
       }
     }
   ]
@@ -138,7 +146,7 @@ export default function ArticleDtvFamille() {
           Visa DTV en famille : faire venir son <span className="text-fuchsia-400">conjoint et ses enfants accompagnants</span>
         </h1>
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 15 min · Mis à jour : 8 août 2026 · Par{" "}
+          Lecture : 15 min · Mis à jour : 23 décembre 2026 · Par{" "}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="visa-dtv-couple-famille-pacs" variant="entete" />
@@ -165,7 +173,7 @@ export default function ArticleDtvFamille() {
           <li><a href="#reconnaissance-unions" className="text-fuchsia-400 hover:text-fuchsia-300 hover:underline transition-colors text-sm md:text-base">2. Reconnaissance des unions : Votre couple est-il éligible ?</a></li>
           <li><a href="#options-non-maries" className="text-fuchsia-400 hover:text-fuchsia-300 hover:underline transition-colors text-sm md:text-base">3. Options et stratégies pour les couples non mariés</a></li>
           <li><a href="#dtv-vs-ltr-nono" className="text-fuchsia-400 hover:text-fuchsia-300 hover:underline transition-colors text-sm md:text-base">4. DTV, LTR, Non-O : Quel visa choisir en famille ?</a></li>
-          <li><a href="#parcours-administratif" className="text-fuchsia-400 hover:text-fuchsia-300 hover:underline transition-colors text-sm md:text-base">5. Le parcours administratif : Traduction et double légalisation</a></li>
+          <li><a href="#parcours-administratif" className="text-fuchsia-400 hover:text-fuchsia-300 hover:underline transition-colors text-sm md:text-base">5. Traduction et légalisation : si elles sont demandées</a></li>
           <li><a href="#accompagnement-specialise" className="text-fuchsia-400 hover:text-fuchsia-300 hover:underline transition-colors text-sm md:text-base">6. L'importance d'un accompagnement spécialisé</a></li>
         </ul>
       </nav>
@@ -179,7 +187,10 @@ export default function ArticleDtvFamille() {
           Commençons par lever le malentendu le plus coûteux, celui que cet article lui-même a longtemps propagé : <strong>le seuil s&apos;applique à chaque demandeur</strong>, accompagnants compris — et à Paris il se compte en euros, 15 000 € par personne, pas en bahts. Ce que le statut d&apos;accompagnant dispense, ce n&apos;est pas les fonds — c&apos;est l&apos;obligation, pour le conjoint, de justifier de sa propre activité éligible.
         </p>
         <p className="mb-4">
-          Sur le portail officiel de l&apos;e-Visa thaïlandais, une fois le <strong>Destination Thailand Visa</strong> sélectionné, un menu déroulant demande le motif du séjour. Trois options s&apos;affichent : <em>Workcation</em>, <em>Thai Soft Power</em>, et <strong>« Spouse and Children under 20 years of age of DTV visa holder »</strong>. C&apos;est cette troisième option que coche le conjoint, et chacun des enfants de moins de 20 ans.
+          Sur le portail officiel de l&apos;e-Visa thaïlandais, une fois le <strong>Destination Thailand Visa</strong> sélectionné, un menu déroulant demande le motif du séjour. Trois options s&apos;affichent : <em>Workcation</em>, <em>Thai Soft Power</em>, et <strong>« Spouse and Children under 20 years of age of DTV visa holder »</strong>. Cette troisième option concerne le conjoint et les enfants accompagnants de moins de 20 ans, sous réserve du cas scolaire ci-dessous.
+        </p>
+        <p className="mb-4">
+          <strong>Enfant inscrit dans une école internationale :</strong> pour une demande à Paris, l&apos;ambassade demande un visa <strong>Non-immigrant ED, et non un DTV</strong>. Cette précision figure dans la <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">liste officielle DTV de Paris</a>.
         </p>
         <figure className="my-8">
           <Image
@@ -199,22 +210,22 @@ export default function ArticleDtvFamille() {
           C&apos;est la nuance que tout le monde confond. Il n&apos;existe pas de formulaire « couple » ni de case « ajouter une personne à charge » : chaque membre de la famille crée sa propre demande, avec son propre passeport, et paie ses propres frais consulaires — environ 350 € par tête, sans exception pour les enfants.
         </p>
         <p className="mb-4">
-          Mais l&apos;accompagnant, lui, <strong>n&apos;a rien à prouver de son côté</strong> : ni activité éligible, ni contrat de télétravail, ni inscription dans une école, ni épargne personnelle. Son dossier s&apos;adosse à celui du titulaire principal.
+          L&apos;accompagnant <strong>n&apos;a pas à justifier de sa propre activité éligible</strong>. Il doit néanmoins fournir ses justificatifs personnels et financiers. Paris autorise un garant pour les mineurs ou les demandeurs DTV accompagnants : ne pas disposer d&apos;une épargne personnelle ne dispense donc pas de la preuve de fonds demandée par le poste.
         </p>
 
-        <h3 className="text-xl font-bold text-white mb-3 mt-8">L&apos;ordre de dépôt, qui n&apos;est pas facultatif</h3>
+        <h3 className="text-xl font-bold text-white mb-3 mt-8">Le visa du titulaire principal à joindre</h3>
         <p className="mb-4">
-          Le dossier de l&apos;accompagnant se réfère à celui du titulaire. Il faut donc déposer d&apos;abord la demande principale, récupérer son numéro de suivi — ou mieux, attendre son approbation — puis seulement créer les dossiers du conjoint et des enfants.
+          Pour le conjoint ou l&apos;enfant accompagnant, la <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">liste officielle de Paris</a> demande la page de passeport et le visa DTV du titulaire principal, en plus de la preuve du lien familial.
         </p>
         <p className="mb-4">
-          Déposer les deux en même temps est possible dans certains cas, mais expose à un refus pour pièce manquante si le dossier principal n&apos;est pas encore référencé. C&apos;est l&apos;erreur d&apos;enchaînement la plus fréquente, et elle coûte les frais consulaires, qui ne sont pas remboursés.
+          La liste ne prévoit pas de remplacer ce visa par un simple numéro de dossier en cours. Si vous envisagez des demandes rapprochées, faites confirmer l&apos;organisation du dépôt par le poste avant de soumettre les dossiers des accompagnants.
         </p>
 
         <h3 className="text-xl font-bold text-white mb-3 mt-8">Ce que fournit l&apos;accompagnant</h3>
         <ul className="space-y-4 mb-6">
           <li className="flex gap-3">
             <span className="text-fuchsia-500 flex-shrink-0">📌</span>
-            <span><strong className="text-white">L&apos;acte de mariage</strong> — ou l&apos;acte de naissance pour un enfant. C&apos;est la pièce maîtresse, celle qui établit le lien. Sans elle, rien n&apos;est possible.</span>
+            <span><strong className="text-white">Une preuve du lien familial</strong> — Paris accepte l&apos;acte de mariage, l&apos;acte de naissance ou le livret de famille.</span>
           </li>
           <li className="flex gap-3">
             <span className="text-fuchsia-500 flex-shrink-0">📌</span>
@@ -226,7 +237,7 @@ export default function ArticleDtvFamille() {
           </li>
           <li className="flex gap-3">
             <span className="text-fuchsia-500 flex-shrink-0">📌</span>
-            <span><strong className="text-white">Une copie du visa principal</strong>, ou son numéro de dossier si les demandes sont déposées de façon rapprochée.</span>
+            <span><strong className="text-white">La page de passeport et le visa DTV du titulaire principal</strong>, conformément à la liste de Paris.</span>
           </li>
         </ul>
 
@@ -267,7 +278,7 @@ export default function ArticleDtvFamille() {
           <strong>Égalité matrimoniale :</strong> Il est important de noter une avancée historique majeure. Depuis l'entrée en vigueur de la <a href="https://www.ratchakitcha.soc.go.th/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">Marriage Equality Act</a> le 23 janvier 2025, la Thaïlande reconnaît pleinement le mariage sans distinction de genre. Les couples de même sexe légalement mariés bénéficient donc exactement des mêmes droits migratoires et consulaires que les couples hétérosexuels.
         </p>
         <p className="mb-4">
-          <strong>Les justificatifs requis :</strong> Un simple livret de famille ne suffit pas lors de l'examen consulaire. L'administration exige la présentation d'un extrait d'acte de mariage officiel, traduit et ayant fait l'objet d'une procédure de double légalisation.
+          <strong>Les justificatifs requis à Paris :</strong> l'acte de mariage, l'acte de naissance ou le livret de famille peuvent établir le lien familial. Il faut également joindre la page de passeport et le DTV du titulaire principal. La <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">liste officielle</a> ne présente pas la traduction et la double légalisation comme systématiques pour ces pièces : faites confirmer les éventuelles formalités supplémentaires adaptées à vos documents.
         </p>
 
         <h3 className="text-xl font-bold text-white mb-3 mt-8">Le PACS et le Concubinage : Le point de blocage</h3>
@@ -355,10 +366,10 @@ export default function ArticleDtvFamille() {
       {/* ── SECTION 5 ── */}
       <section className="mb-12" id="parcours-administratif">
         <h2 className="text-2xl font-bold text-white mb-4 scroll-mt-24">
-          5. Le parcours administratif : Traduction et double légalisation
+          5. Traduction et légalisation : si elles sont demandées
         </h2>
         <p className="mb-4">
-          Le principal motif de ralentissement ou de refus des dossiers familiaux réside dans la non-conformité des actes d'état civil (actes de mariage ou actes de naissance des enfants).
+          Avant d'engager des frais, distinguez les pièces exigées pour le DTV des formalités de légalisation d'un acte français. La liste DTV de Paris accepte le livret de famille et ne demande pas une double légalisation systématique. Si le poste réclame un document légalisé, suivez la procédure correspondant à cet acte.
         </p>
         <figure className="my-8">
           <Image
@@ -369,25 +380,28 @@ export default function ArticleDtvFamille() {
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            La Thaïlande n&apos;est pas signataire de La Haye : l&apos;apostille ne suffit pas. Il faut le MEAE, puis la traduction, puis l&apos;ambassade.
+            Si une légalisation est demandée, le circuit publié passe par le notariat français puis l&apos;ambassade, sous réserve des exceptions territoriales.
           </figcaption>
         </figure>
         
         <div className="border border-red-500/30 bg-red-500/5 rounded-xl p-5 mb-6">
           <p className="text-red-400 font-semibold mb-2">⚠️ Note juridique importante :</p>
           <p className="text-gray-400 text-sm">
-            La Thaïlande n'étant pas signataire de la Convention de La Haye, la simple apposition d'une apostille sur vos documents français est insuffisante. 
+            Une demande de légalisation ne se confond pas avec une apostille. Vérifiez la formalité attendue avant de commander une traduction ou de faire certifier un acte.
           </p>
         </div>
 
         <p className="mb-4">
-          Pour qu'un document public français soit opposable auprès des autorités thaïlandaises, il doit obligatoirement suivre la procédure de <strong>double légalisation</strong> :
+          La <a href="https://www.thaiembassy.fr/fr/service-consulaire/legalisation/legalisation-francais/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">procédure de légalisation publiée par Paris</a> prévoit :
         </p>
         <ol className="list-decimal pl-5 space-y-2 mb-6 text-gray-400 marker:text-white marker:font-bold">
-          <li><strong>En France :</strong> Obtention de l'acte original certifié, suivi d'une première légalisation par le Ministère de l'Europe et des Affaires Étrangères (MEAE).</li>
-          <li><strong>Traduction :</strong> Traduction intégrale du document vers l'anglais ou le thaï par un traducteur assermenté.</li>
-          <li><strong>Au Consulat :</strong> Seconde légalisation du document et de sa traduction par <a href="https://www.thaiembassy.fr/fr/service-consulaire/legalisation/" target="_blank" rel="noopener noreferrer" className="text-fuchsia-400 hover:underline">l'Ambassade Royale de Thaïlande à Paris</a>.</li>
+          <li><strong>En France :</strong> légalisation préalable par la chambre ou le conseil des notaires compétent. L'ambassade vérifie notamment le code QR, le numéro de dossier et la date de délivrance.</li>
+          <li><strong>Traduction :</strong> suivre les exigences de la procédure applicable à l'acte et à sa traduction. Pour la procédure avec traduction thaïlandaise, celle-ci doit aussi reprendre la vignette notariale.</li>
+          <li><strong>À l'ambassade :</strong> sur-légalisation des pièces préalablement légalisées, selon les instructions du service.</li>
         </ol>
+        <p className="mb-4 text-sm text-gray-400">
+          Exception publiée : les actes publics établis en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna et dans les Terres australes et antarctiques françaises relèvent encore du MEAE pour la première légalisation.
+        </p>
 
         <p>
           Concernant la question géographique du dépôt, ce n'est plus une question de préférence depuis le 31 août 2026 : la demande doit être déposée auprès du poste consulaire dont vous relevez par votre nationalité ou par votre résidence légale — la plateforme e-Visa rattachée à Paris pour un Français vivant en France. Déposer auprès d'une ambassade thaïlandaise d'un pays limitrophe en Asie n'est plus une option pour qui ne réside pas dans ce pays : ce n'est pas seulement plus compliqué qu'avant, c'est fermé.
