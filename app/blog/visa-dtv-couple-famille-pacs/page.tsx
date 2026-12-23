@@ -146,7 +146,7 @@ export default function ArticleDtvFamille() {
           Visa DTV en famille : faire venir son <span className="text-fuchsia-400">conjoint et ses enfants accompagnants</span>
         </h1>
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 15 min · Mis à jour : 22 décembre 2026 · Par{" "}
+          Lecture : 15 min · Mis à jour : 23 décembre 2026 · Par{" "}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="visa-dtv-couple-famille-pacs" variant="entete" />
