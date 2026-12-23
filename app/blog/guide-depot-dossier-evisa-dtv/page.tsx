@@ -63,7 +63,7 @@ const articleSchema = {
     },
   },
   datePublished: '2026-06-25',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-23',
 };
 
 const faqSchema = {
@@ -136,7 +136,7 @@ export default function EVisaGuidePage() {
         </h1>
 
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 10 min · Mis à jour : 22 décembre 2026 · Par{' '}
+          Lecture : 10 min · Mis à jour : 23 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="guide-depot-dossier-evisa-dtv" variant="entete" />
@@ -331,8 +331,9 @@ export default function EVisaGuidePage() {
             que votre passeport montre que vous êtes actuellement en Asie.
           </li>
           <li>
-            <strong className="text-white">L'absence de traduction :</strong> fournir un document
-            français non traduit ou non légalisé.
+            <strong className="text-white">Une langue non conforme aux consignes :</strong> omettre
+            une traduction expressément demandée pour une pièce. La liste de Paris ne prévoit pas
+            de traduction assermentée ni de légalisation systématique de tous les documents français.
           </li>
           <li>
             <strong className="text-white">Le formatage des PDF :</strong> envoyer des justificatifs

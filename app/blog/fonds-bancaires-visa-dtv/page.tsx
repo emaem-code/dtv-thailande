@@ -58,7 +58,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-01",
-  "dateModified": "2026-12-22"
+  "dateModified": "2026-12-23"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -210,7 +210,7 @@ export default function BlogArticleDTV() {
         </h1>
 
         <p className="text-base text-gray-500 mt-4">
-          Lecture : 8 min · Mis à jour : 22 décembre 2026 · Par{' '}
+          Lecture : 8 min · Mis à jour : 23 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="fonds-bancaires-visa-dtv" variant="entete" />
@@ -537,20 +537,21 @@ export default function BlogArticleDTV() {
           6. Le cas spécifique du DTV &quot;Soft Power&quot;
         </h2>
         <p className="mb-4">
-          Si l&apos;exigence des 500 000 THB reste immuable pour tous les profils, le <Link href="/blog/visa-dtv-soft-power-ecoles" className="text-teal-500 hover:underline font-medium">DTV Soft Power</Link>
-          offre un{' '}
-          <strong className="text-white">avantage colossal sur le reste de la documentation</strong>.
+          Le <Link href="/blog/visa-dtv-soft-power-ecoles" className="text-teal-500 hover:underline font-medium">DTV Soft Power</Link>
+          repose sur des justificatifs d&apos;activité différents de ceux du Workcation.
+          Pour un dépôt à Paris, la preuve financière reste de <MontantFonds prefixe="" />
+          {' '}sur chacun des trois derniers relevés mensuels.
         </p>
         <p className="mb-4">
-          En passant par une inscription en école de cuisine thaïlandaise certifiée, vous n&apos;avez
-          plus besoin de justifier de fiches de paie, de contrats de travail ou de portfolio
-          professionnel. L&apos;ambassade se concentre uniquement sur l&apos;inscription à l&apos;école et
-          sur la validité de votre relevé bancaire.
+          La <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-teal-500 hover:underline">liste officielle de Paris</a>
+          {' '}demande une lettre d&apos;acceptation de l&apos;organisme, les justificatifs de celui-ci
+          et une preuve de paiement. Les pièces communes, notamment celles concernant la résidence,
+          les fonds et le casier judiciaire, restent nécessaires.
         </p>
         <p>
-          De plus, lors d&apos;un dépôt au Laos pour cette catégorie, les relevés bancaires en
-          français passent généralement sans problème — vous économisant ainsi des centaines
-          d&apos;euros en frais de traduction certifiée.
+          Les langues acceptées et les éventuelles traductions doivent être vérifiées auprès du
+          poste compétent. Choisir la voie Soft Power ne garantit ni une dispense de traduction
+          ni une économie fixe sur ces frais.
         </p>
       </section>
 

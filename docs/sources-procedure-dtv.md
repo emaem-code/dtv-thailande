@@ -99,3 +99,13 @@ https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necess
 - Point 6.3 : page du passeport et visa DTV du titulaire principal, avec le justificatif familial. La liste ne propose pas un numéro de dossier comme remplacement du visa. Suppression de cette alternative non sourcée et des affirmations sur le dépôt simultané ; renvoi au poste pour organiser des demandes rapprochées.
 
 Application : `visa-dtv-couple-famille-pacs`, sa FAQ commune au rendu et au JSON-LD, son résumé dans le catalogue du blog et sa date de modification éditoriale. Aucun changement de calcul tarifaire ou de règle du formulaire.
+
+## Contrôle du 23 décembre 2026 — répétitions sur les traductions
+
+Poste : Paris. Sources relues le 23 décembre 2026 :
+- Liste DTV, points 3 à 6 : https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/
+- Informations générales, sections 1, 3 et 5.2 : https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/
+
+La liste distingue les pièces professionnelles Workcation des justificatifs de l'organisme et de l'activité Soft Power, tout en conservant les pièces communes. Elle ne publie aucune obligation générale de traduction assermentée ou de légalisation de tous les documents français, ni une économie garantie selon la catégorie. Les conditions de résidence et la compétence territoriale déterminent le poste ; la seule nationalité française ne permet pas d'affirmer un dépôt obligatoire à Paris.
+
+Application : dernières répétitions dans les guides fonds bancaires, dépôt e-Visa et écoles Soft Power. Retrait de l'avantage de traduction non sourcé attribué à un dépôt au Laos ; clarification des pièces communes et du seuil parisien. Dates éditoriales et catalogue alignés au 23 décembre. Les autres informations historiques ou propres à d'autres postes restent hors du périmètre de cette relecture.
