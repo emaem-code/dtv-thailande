@@ -21,8 +21,8 @@ export const metadata: Metadata = {
     canonical: 'https://dtv-thailande.fr/blog/fonds-bancaires-visa-dtv', // <-- AJOUT DU CANONICAL ICI
   },
   openGraph: {
-    title: 'Preuve bancaire visa DTV : 500 000 THB, 3 ou 6 mois ?',
-    description: "Découvrez les exigences officielles des ambassades sur l'historique bancaire stable pour le Visa DTV.",
+    title: 'Preuve bancaire visa DTV : 15 000 € à Paris, 3 relevés mensuels',
+    description: "Le seuil parisien, les trois relevés mensuels et les conditions à vérifier pour un autre poste.",
     url: 'https://dtv-thailande.fr/blog/fonds-bancaires-visa-dtv',
     siteName: 'DTV Thaïlande',
     locale: 'fr_FR',
@@ -40,8 +40,8 @@ const articleSchema = {
     "@type": "WebPage",
     "@id": "https://dtv-thailande.fr/blog/fonds-bancaires-visa-dtv"
   },
-  "headline": "Visa DTV : Faut-il bloquer les 500 000 THB pendant 3 ou 6 mois ?",
-  "description": "Exigences officielles des ambassades sur la preuve financière de 500 000 THB pour le Visa DTV.",
+  "headline": "Preuve bancaire visa DTV : 15 000 € à Paris, 3 relevés mensuels",
+  "description": "À Paris, 15 000 euros disponibles sur chacun des trois derniers relevés mensuels ; les autres postes sont à vérifier séparément.",
   "image": "https://dtv-thailande.fr/images/blog/fonds-bancaires-visa-dtv.jpg",  
   "author": {
     "@type": "Person",
@@ -58,7 +58,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-01",
-  "dateModified": "2026-12-23"
+  "dateModified": "2026-12-25"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -117,60 +117,6 @@ const faqSchema = {
   ],
 };
 
-// ─── TABLEAU COMPARATIF DES AMBASSADES ───────────────────────────────────────
-/**
- * Depuis le 31 août 2026, la colonne qui compte n'est plus la difficulté du
- * poste mais son accessibilité : on ne dépose plus là où c'est le plus simple,
- * mais là où l'on relève par sa nationalité ou sa résidence légale.
- */
-const ambassades = [
-  {
-    ville: 'Paris',
-    pays: '🇫🇷 France',
-    delai: '3 mois',
-    traduction: 'Pas d’obligation générale publiée ; à vérifier selon les pièces',
-    traitement: '3–4 semaines',
-    acces: 'Français et résidents en France',
-    accesColor: 'text-emerald-400',
-  },
-  {
-    ville: 'Genève',
-    pays: '🇨🇭 Suisse',
-    delai: '3 mois',
-    traduction: 'Assermentée souvent exigée',
-    traitement: '3–4 semaines',
-    acces: 'Résidents légaux en Suisse',
-    accesColor: 'text-emerald-400',
-  },
-  {
-    ville: 'Vientiane',
-    pays: '🇱🇦 Laos',
-    delai: '3 mois',
-    traduction: 'Souvent acceptée en français',
-    traitement: '3–4 jours ouvrables',
-    acces: 'Fermée — sauf résidents du Laos',
-    accesColor: 'text-red-400',
-  },
-  {
-    ville: 'Kuala Lumpur',
-    pays: '🇲🇾 Malaisie',
-    delai: '3 mois',
-    traduction: 'Souvent acceptée',
-    traitement: '3–4 jours ouvrables',
-    acces: 'Fermée — sauf résidents de Malaisie',
-    accesColor: 'text-red-400',
-  },
-  {
-    ville: 'Phnom Penh',
-    pays: '🇰🇭 Cambodge',
-    delai: '3 mois',
-    traduction: 'Variable',
-    traitement: '3–5 jours',
-    acces: 'Fermée — sauf résidents du Cambodge',
-    accesColor: 'text-red-400',
-  },
-];
-
 // ─── TYPES DE COMPTES BANCAIRES ───────────────────────────────────────────────
 const comptes = [
   { type: 'Compte courant classique', verdict: '✅ Accepté', note: 'Méthode la plus sûre et transparente.', color: 'border-emerald-500/30 bg-emerald-500/5' },
@@ -210,7 +156,7 @@ export default function BlogArticleDTV() {
         </h1>
 
         <p className="text-base text-gray-500 mt-4">
-          Lecture : 8 min · Mis à jour : 23 décembre 2026 · Par{' '}
+          Lecture : 8 min · Mis à jour : 25 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="fonds-bancaires-visa-dtv" variant="entete" />
@@ -274,7 +220,7 @@ export default function BlogArticleDTV() {
         <h2 className="text-xl font-bold text-white mb-4">Sommaire de l'article</h2>
         <ul className="space-y-3">
           <li><a href="#logique-financiere" className="text-teal-500 hover:text-teal-400 hover:underline transition-colors text-sm md:text-base">1. Pourquoi la Thaïlande exige-t-elle 500 000 THB ?</a></li>
-          <li><a href="#delais-ambassades" className="text-teal-500 hover:text-teal-400 hover:underline transition-colors text-sm md:text-base">2. Trois mois partout : d'où vient la rumeur des six mois ?</a></li>
+          <li><a href="#delais-ambassades" className="text-teal-500 hover:text-teal-400 hover:underline transition-colors text-sm md:text-base">2. Trois mois à Paris : vérifier les exigences de votre poste</a></li>
           <li><a href="#erreur-virement" className="text-teal-500 hover:text-teal-400 hover:underline transition-colors text-sm md:text-base">3. L'erreur fatale : le virement de dernière minute</a></li>
           <li><a href="#types-comptes" className="text-teal-500 hover:text-teal-400 hover:underline transition-colors text-sm md:text-base">4. Quels types de comptes bancaires sont acceptés ?</a></li>
           <li><a href="#taux-change" className="text-teal-500 hover:text-teal-400 hover:underline transition-colors text-sm md:text-base">5. La règle d'or du taux de change (EUR / THB)</a></li>
@@ -306,26 +252,20 @@ export default function BlogArticleDTV() {
         </p>
       </section>
 
-      {/* ── SECTION 2 + TABLEAU ── */}
+      {/* ── SECTION 2 : EXIGENCES DU POSTE ── */}
       <section className="mb-12">
         <h2 id="delais-ambassades" className="text-2xl font-bold text-white mb-4 scroll-mt-24">
-          2. Trois mois partout : d'où vient la rumeur des six mois ?
+          2. Trois mois à Paris : vérifier les exigences de votre poste
         </h2>
         <p className="mb-4">
-          C&apos;est ici que la confusion règne en maître, et la réponse va sans doute vous
-          surprendre : <strong className="text-white">c&apos;est 3 mois partout, Paris comprise.</strong>{' '}
-          L&apos;ambassade de Thaïlande en France le publie noir sur blanc sur son propre site.
+          <strong className="text-white">Paris demande trois relevés mensuels.</strong> Cette exigence est publiée pour ce poste : elle ne permet pas d&apos;affirmer que tous les consulats appliquent la même durée ou acceptent les mêmes justificatifs.
         </p>
         <p className="mb-4">
-          Alors d&apos;où vient la rumeur des six mois ? De la marge de manœuvre des officiers
-          consulaires. Face à un compte au solde irrégulier, ou fraîchement alimenté par un
-          virement inexpliqué, l&apos;agent réclame des relevés complémentaires pour remonter plus
-          loin. Ce n&apos;est pas une règle : c&apos;est une réaction. Et elle se déclenche sur la
-          qualité de votre dossier, pas sur le choix de votre ambassade.
+          Pour préparer le dossier, partez de la liste officielle du poste dont vous relevez. Un complément demandé pendant l&apos;instruction ne devient pas pour autant une nouvelle règle générale. Si la durée d&apos;historique n&apos;est pas publiée localement, vérifiez les instructions nationales applicables ou demandez une confirmation au poste.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-200 mt-8 mb-3">
-          Paris : même durée, mais deux frictions coûteuses
+          Paris : le montant, les relevés et le calendrier
         </h3>
         <p className="mb-5">
           Si vous faites vos démarches depuis la France, comme l&apos;indique{' '}
@@ -347,58 +287,10 @@ export default function BlogArticleDTV() {
           La liste DTV de Paris ne prévoit pas de traduction assermentée systématique de tous les documents français, ni de forfait de 150 à 300 €. Vérifiez les besoins pour vos pièces avant de payer une traduction. Pour le calendrier, l&apos;ambassade annonce environ quatre semaines d&apos;instruction, parfois davantage, et <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-teal-500 hover:underline">conseille un dépôt deux à trois mois avant le départ</a>.
         </p>
 
-        <h3 className="text-xl font-semibold text-gray-200 mt-6 mb-3">
-          L&apos;Asie : fermée depuis le 31 août 2026
-        </h3>
-        <p className="mb-4">
-          Cet article évoquait auparavant un dépôt au Laos, au Cambodge ou en Malaisie pour des non-résidents.{' '}
-          <strong className="text-white">Cette voie n&apos;existe plus.</strong> Depuis le 31 août
-          2026, ces postes n&apos;acceptent que leurs propres ressortissants et les titulaires
-          d&apos;une résidence légale dans le pays. Un séjour touristique au Laos ne vous y rattache
-          pas.
-        </p>
         <p className="mb-6">
-          Elle reste ouverte à une seule catégorie de lecteurs : ceux qui{' '}
-          <strong className="text-white">résident légalement</strong> dans l&apos;un de ces pays —
-          permis de travail, titre de séjour, visa étudiant en cours de validité. Pour tous les
-          autres, la question du choix de l&apos;ambassade ne se pose plus : c&apos;est Paris, et le
-          tableau ci-dessous ne sert donc qu&apos;à situer votre propre cas.
-        </p>
 
-        {/* TABLEAU COMPARATIF */}
-        <div className="overflow-x-auto rounded-2xl border border-gray-800 mb-2">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="bg-[#111111] border-b border-gray-800">
-                <th className="text-left px-4 py-3 text-gray-400 font-semibold">Ambassade</th>
-                <th className="text-left px-4 py-3 text-gray-400 font-semibold">Délai exigé</th>
-                <th className="text-left px-4 py-3 text-gray-400 font-semibold hidden md:table-cell">Traduction FR</th>
-                <th className="text-left px-4 py-3 text-gray-400 font-semibold hidden md:table-cell">Traitement</th>
-                <th className="text-left px-4 py-3 text-gray-400 font-semibold">Qui peut y déposer</th>
-              </tr>
-            </thead>
-            <tbody>
-              {ambassades.map((a, i) => (
-                <tr
-                  key={a.ville}
-                  className={`border-b border-gray-800/60 ${i % 2 === 0 ? 'bg-[#0d0d0d]' : 'bg-[#0a0a0a]'}`}
-                >
-                  <td className="px-4 py-3">
-                    <span className="text-white font-semibold">{a.ville}</span>
-                    <br />
-                    <span className="text-gray-500 text-xs">{a.pays}</span>
-                  </td>
-                  <td className="px-4 py-3 font-bold text-white">{a.delai}</td>
-                  <td className="px-4 py-3 text-gray-400 hidden md:table-cell">{a.traduction}</td>
-                  <td className="px-4 py-3 text-gray-400 hidden md:table-cell">{a.traitement}</td>
-                  <td className={`px-4 py-3 font-semibold ${a.accesColor}`}>{a.acces}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-gray-600 italic mt-2">
-          * Données issues des dossiers suivis sur le terrain en 2025–2026. Les pratiques consulaires peuvent évoluer.
+          Pour un autre pays, vérifiez la juridiction et les justificatifs publiés par le poste concerné avant d&apos;organiser le dépôt. La nationalité française ne rend pas Paris automatiquement compétent : ses <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:underline">conditions de résidence et de présence</a> doivent aussi être remplies. Ne déduisez pas les délais, traductions ou durées d&apos;historique d&apos;un poste à partir d&apos;un autre.
+
         </p>
       </section>
 
@@ -497,22 +389,19 @@ export default function BlogArticleDTV() {
         <p className="mb-4">
           C&apos;est le piège le plus coûteux de tout le dossier, et il ne vient pas des banques
           mais d&apos;un raisonnement de bon sens. La règle nationale thaïlandaise parle de
-          500 000 THB. On convertit donc au cours du jour, on trouve environ 13 100 €, et on
-          calibre son relevé là-dessus.
+          500 000 THB. On peut être tenté de convertir au cours du jour et de calibrer son relevé sur ce résultat.
         </p>
         <p className="mb-4">
           <strong className="text-white">C&apos;est faux pour un dépôt à Paris.</strong>{' '}
           L&apos;ambassade de Thaïlande en France ne convertit rien : elle publie son propre
           montant, en euros, sur sa page de documents requis — un solde créditeur non bloqué
           d&apos;au moins <MontantFonds prefixe="" /> par personne, et ce chacun des trois
-          derniers mois. Soit près de deux mille euros de plus que la contre-valeur des
-          500 000 THB.
+          derniers mois. Le cours du baht ne modifie pas ce seuil parisien.
         </p>
         <p className="mb-4">
           Un dossier calibré sur la conversion se présente donc sous le seuil du poste, avec des
           relevés parfaitement propres et une somme parfaitement insuffisante. Les frais
-          consulaires ne sont pas remboursés, et le refus n&apos;est pas motivé : vous repartez
-          sans savoir que votre erreur tenait à une unité de compte.
+          consulaires ne sont pas remboursés. Paris indique qu&apos;un motif de refus est communiqué par courriel e-Visa ; cela ne garantit pas une explication détaillée de chaque point du dossier. Consultez les <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:underline">informations générales de l&apos;ambassade</a> avant une éventuelle nouvelle demande.
         </p>
         <p className="mb-4">
           Et ne visez pas le montant exact. Un relevé à{' '}

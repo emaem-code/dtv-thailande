@@ -63,7 +63,7 @@ const articleSchema = {
     },
   },
   datePublished: '2026-06-25',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-25',
 };
 
 const faqSchema = {
@@ -99,7 +99,7 @@ const faqSchema = {
       name: "Combien de temps l'Ambassade met-elle pour traiter un e-Visa DTV depuis la France ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Selon les constats sur le terrain, le délai de traitement pour les résidents français oscille entre 3 et 4 semaines ouvrées. Il est fortement déconseillé de réserver des billets d'avion non remboursables avant la validation finale.",
+        text: "L'ambassade de Paris annonce environ quatre semaines d'instruction, parfois davantage, et recommande de déposer deux à trois mois avant le départ. Une demande de pièces complémentaires peut allonger ce délai ; aucune date de délivrance ne peut être garantie.",
       },
     },
     {
@@ -136,7 +136,7 @@ export default function EVisaGuidePage() {
         </h1>
 
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 10 min · Mis à jour : 23 décembre 2026 · Par{' '}
+          Lecture : 10 min · Mis à jour : 25 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="guide-depot-dossier-evisa-dtv" variant="entete" />
@@ -349,14 +349,10 @@ export default function EVisaGuidePage() {
       <section className="mb-12">
         <h2 className="text-2xl font-bold text-white mb-4">Délais de traitement à l'ambassade de Paris</h2>
         <p className="mb-4">
-          Une fois le bouton Submit pressé et les frais payés, votre dossier passe en statut Pending.
-          Pour un dépôt via l'e-Visa à Paris, les retours terrain constatent un délai de traitement
-          entre <strong className="text-white">3 et 4 semaines ouvrées</strong>.
+          Après l&apos;envoi et le paiement, suivez l&apos;état de votre dossier dans e-Visa. Paris annonce <strong className="text-white">environ quatre semaines d&apos;instruction</strong>, parfois davantage selon le dossier et les pièces complémentaires demandées. Ce n&apos;est pas un délai garanti.
         </p>
         <p>
-          Ce délai peut s'allonger en cas de statut Pending for Document. Anticipez votre demande au
-          minimum un mois et demi avant votre vol, mais évitez de déposer trop tôt si vos relevés
-          bancaires risquent d'être jugés trop anciens.
+          L&apos;ambassade <a href="https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">recommande un dépôt deux à trois mois avant le départ</a>. Préparez les justificatifs actualisés à la date du dépôt et surveillez votre compte e-Visa ainsi que vos courriels, y compris les indésirables, pour répondre aux demandes de complément.
         </p>
       </section>
 

@@ -31,7 +31,7 @@ const faqSchema = {
       name: "Est-ce que je deviens imposable en Thaïlande dès que j'ai mon Visa DTV ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Non. Le visa n'a aucun effet fiscal. Seule la présence effective de 180 jours ou plus sur une année civile déclenche la résidence fiscale thaïlandaise.",
+        text: "Le DTV ne détermine pas, à lui seul, votre imposition. La résidence fiscale thaïlandaise est atteinte à 180 jours de présence cumulés ou plus dans l'année civile. Des revenus de source thaïlandaise peuvent toutefois être imposables même en dessous de ce seuil ; les revenus de source étrangère suivent des conditions distinctes.",
       },
     },
     {
@@ -55,7 +55,7 @@ const faqSchema = {
       name: 'Dois-je déclarer mes revenus en Thaïlande si je ne rapatrie rien ?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Les revenus étrangers non rapatriés ne sont pas dans le champ de l'impôt thaïlandais. L'obligation de déposer une déclaration se déclenche si vos revenus taxables en Thaïlande dépassent un seuil légal.",
+        text: "L'absence de transfert ne suffit pas à écarter toute obligation fiscale. Les revenus de source thaïlandaise sont à examiner même s'ils sont versés à l'étranger. Pour les revenus de source étrangère, il faut distinguer l'année de perception, la résidence cette année-là et le rapatriement, puis les seuils déclaratifs et la convention applicable.",
       },
     },
     {
@@ -110,7 +110,7 @@ export default function ArticleFiscaliteThailande() {
         </h1>
 
         <p className="text-base text-gray-500 mt-6">
-          Lecture : 14 min · Mis à jour : {post.date} · Par{' '}
+          Lecture : 14 min · Mis à jour : {new Date(post.modifiedAt).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="fiscalite-thailande-expatries-residence-fiscale" variant="entete" />
@@ -152,7 +152,7 @@ export default function ArticleFiscaliteThailande() {
       <nav className="bg-[#111111] border border-white/10 rounded-2xl p-6 md:p-8 mb-12 shadow-lg">
         <h2 className="text-xl font-bold text-white mb-4">Au programme de ce guide :</h2>
         <ul className="space-y-3">
-          <li><a href="#regle-180-jours" className="text-emerald-400 hover:text-emerald-300 hover:underline transition-colors text-sm md:text-base">1. La règle de base : 180 jours, et rien d&apos;autre</a></li>
+          <li><a href="#regle-180-jours" className="text-emerald-400 hover:text-emerald-300 hover:underline transition-colors text-sm md:text-base">1. La résidence fiscale : 180 jours cumulés</a></li>
           <li><a href="#reforme-2024" className="text-emerald-400 hover:text-emerald-300 hover:underline transition-colors text-sm md:text-base">2. Ce que la réforme de 2024 a réellement changé</a></li>
           <li><a href="#reforme-suspendue" className="text-emerald-400 hover:text-emerald-300 hover:underline transition-colors text-sm md:text-base">3. La réforme annoncée qui n&apos;est jamais arrivée</a></li>
           <li><a href="#retraite" className="text-emerald-400 hover:text-emerald-300 hover:underline transition-colors text-sm md:text-base">4. Vous êtes retraité français</a></li>
@@ -166,7 +166,7 @@ export default function ArticleFiscaliteThailande() {
       {/* ── SECTION 1 ── */}
       <section className="mb-12">
         <h2 id="regle-180-jours" className="text-2xl font-bold text-white mb-4 scroll-mt-24">
-          1. La règle de base : 180 jours, et rien d&apos;autre
+          1. La résidence fiscale : 180 jours cumulés
         </h2>
         <p className="mb-4">
           Commençons par le seul point sur lequel il n&apos;existe aucune ambiguïté.
@@ -176,6 +176,9 @@ export default function ArticleFiscaliteThailande() {
           fixe un seuil unique : toute personne présente en Thaïlande{' '}
           <strong className="text-white">180 jours ou plus au cours d&apos;une année civile</strong>{' '}
           (du 1er janvier au 31 décembre) est résident fiscal thaïlandais.
+        </p>
+        <p className="mb-6">
+          Ce seuil ne suffit pas à déterminer l&apos;imposition. L&apos;<a href="https://www.rd.go.th/english/37749.html" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">article 41</a> distingue les revenus de source thaïlandaise, même payés à l&apos;étranger, des revenus de source étrangère. Un client ou un compte bancaire étranger ne suffit donc pas à conclure que votre revenu est étranger.
         </p>
 
         <figure className="my-8">
@@ -187,8 +190,7 @@ export default function ArticleFiscaliteThailande() {
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            Le compteur repart à zéro chaque 1er janvier. C&apos;est le seul chiffre qui détermine
-            votre statut fiscal thaïlandais.
+            Le décompte de la présence repart à zéro chaque 1er janvier. Il détermine la résidence fiscale au sens du droit thaïlandais, pas à lui seul tous les revenus imposables.
           </figcaption>
         </figure>
 
@@ -206,8 +208,7 @@ export default function ArticleFiscaliteThailande() {
           </li>
           <li>
             <strong className="text-white">Votre visa n&apos;y change rien.</strong> Un visa est une
-            autorisation de séjour, pas un statut fiscal. Le DTV ne vous rend pas imposable, et il ne
-            vous en protège pas non plus. Seul le décompte des jours compte.
+            autorisation de séjour, pas une exonération fiscale. La résidence, la source des revenus et les conventions applicables doivent être examinées séparément.
           </li>
         </ul>
 
@@ -249,25 +250,19 @@ export default function ArticleFiscaliteThailande() {
           Depuis le 1er janvier 2024 : la faille est fermée
         </h3>
         <p className="mb-4">
-          L&apos;<strong className="text-white">ordre Por. 161/2566</strong> du Revenue Department a
-          supprimé ce mécanisme. Désormais, un résident fiscal thaïlandais est imposable sur ses
-          revenus de source étrangère{' '}
-          <strong className="text-white">rapatriés en Thaïlande, quelle que soit l&apos;année où ils
-          ont été perçus</strong>. Les taux appliqués sont ceux du barème progressif thaïlandais, de{' '}
-          <strong className="text-white">5 % à 35 %</strong>.
+          Les règles appliquées depuis 2024 concernent les revenus de source étrangère perçus à partir du 1er janvier 2024 pendant une année où la personne est résidente fiscale thaïlandaise. Leur rapatriement en Thaïlande peut être imposable l&apos;année du transfert, même si celui-ci intervient plus tard. Le <a href="https://www.rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">Revenue Department détaille ces conditions, pages 2 à 4</a>, sous réserve des exonérations et conventions applicables.
         </p>
 
         <figure className="my-8">
           <Image
             src="/images/blog/fiscalite-thailande-virement-rapatrie.jpg"
-            alt="Virement de revenus étrangers vers la Thaïlande — seul le montant rapatrié est imposable"
+            alt="Virement de revenus étrangers vers la Thaïlande : vérifier leur origine, leur date et les conditions du rapatriement"
             width={1200}
             height={800}
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            La Thaïlande n&apos;impose pas le revenu mondial. Seules les sommes que vous faites
-            entrer dans le pays sont dans le champ.
+            Le rapatriement intervient dans le traitement des revenus de source étrangère. Les revenus de source thaïlandaise relèvent d&apos;une autre règle, même lorsqu&apos;ils sont payés à l&apos;étranger.
           </figcaption>
         </figure>
 
@@ -277,7 +272,7 @@ export default function ArticleFiscaliteThailande() {
         <p className="mb-6">
           Un second texte, l&apos;<strong className="text-white">ordre Por. 162/2566</strong> publié
           en novembre 2023, a introduit une exception essentielle : les revenus{' '}
-          <strong className="text-white">perçus avant le 1er janvier 2024</strong> restent exonérés,
+          <strong className="text-white">de source étrangère perçus avant le 1er janvier 2024</strong> ne relèvent pas de ce dispositif,
           même s&apos;ils sont rapatriés aujourd&apos;hui. Concrètement, une épargne constituée
           jusqu&apos;au 31 décembre 2023 échappe au dispositif — à condition, évidemment, de pouvoir
           documenter l&apos;antériorité des sommes.
@@ -286,13 +281,7 @@ export default function ArticleFiscaliteThailande() {
         <div className="bg-emerald-500/5 border border-emerald-500/25 rounded-2xl p-6">
           <p className="text-white font-semibold mb-2">Deux mots qui font toute la différence</p>
           <p className="text-sm text-gray-300 leading-relaxed">
-            Toute la réforme repose sur la notion de{' '}
-            <strong className="text-white">revenu rapatrié</strong>. Ce n&apos;est pas votre revenu
-            mondial qui est visé, mais les sommes que vous faites entrer en Thaïlande. Contrairement
-            à ce qu&apos;on lit régulièrement, la Thaïlande n&apos;a pas adopté un système
-            d&apos;imposition sur le revenu mondial. Un résident fiscal thaïlandais qui ne fait
-            entrer aucun revenu étranger dans le pays n&apos;a, sur ces revenus, rien à déclarer
-            localement.
+            La notion de <strong className="text-white">revenu rapatrié</strong> concerne ici les revenus de source étrangère. Elle ne permet pas de conclure qu&apos;un travail exercé en Thaïlande échappe à l&apos;impôt parce que son paiement reste sur un compte étranger. Faites qualifier votre activité et vos revenus avant de décider de vos déclarations.
           </p>
         </div>
       </section>
@@ -454,13 +443,7 @@ export default function ArticleFiscaliteThailande() {
           Chiang Mai plus de 180 jours par an.
         </p>
         <p className="mb-6">
-          Vous êtes résident fiscal thaïlandais. Et{' '}
-          <strong className="text-white">chaque euro que vous faites entrer en Thaïlande</strong> —
-          pour payer votre loyer, vos courses, votre scooter — constitue potentiellement un revenu
-          étranger rapatrié, imposable au barème progressif. Contrairement au retraité, vous
-          n&apos;avez pas de disposition conventionnelle qui vous protège automatiquement : un revenu
-          d&apos;activité indépendante n&apos;a pas le même traitement qu&apos;une pension de source
-          française.
+          Vous êtes résident fiscal thaïlandais. Il faut ensuite qualifier la source de vos revenus : une activité exercée en Thaïlande peut produire un revenu de source thaïlandaise, même si le client et le compte bancaire sont à l&apos;étranger. Si le revenu est de source étrangère, examinez les conditions de perception et de rapatriement décrites plus haut. Le traitement dépend aussi de la convention fiscale applicable ; il ne se déduit pas du seul montant de vos virements.
         </p>
 
         <div className="bg-[#111111] border-l-4 border-amber-500 rounded-r-2xl p-6 mb-6">
@@ -588,15 +571,11 @@ export default function ArticleFiscaliteThailande() {
           </li>
           <li>
             <strong className="text-white">Le DTV ne vous rend pas imposable non plus.</strong> Vous
-            pouvez parfaitement détenir un DTV et rester sous les 180 jours, donc hors du champ de la
-            résidence fiscale thaïlandaise.
+            pouvez détenir un DTV et rester sous les 180 jours de présence dans l&apos;année, sans devenir résident fiscal selon ce critère. Cela n&apos;exclut pas une imposition sur des revenus de source thaïlandaise.
           </li>
         </ul>
         <p>
-          La seule interaction réelle entre les deux sujets tient à une coïncidence de calendrier :
-          la durée de séjour autorisée par entrée, 180 jours, correspond exactement au seuil de
-          résidence fiscale. Un titulaire de DTV qui consomme la totalité de son séjour et revient
-          dans la même année civile bascule mécaniquement.
+          Attention au calendrier : les 180 jours autorisés par entrée et les 180 jours cumulés sur l&apos;année civile n&apos;ont pas le même objet. Un seul séjour peut atteindre le seuil fiscal s&apos;il compte au moins 180 jours dans la même année ; un retour supplémentaire n&apos;est pas nécessaire.
         </p>
       </section>
 
@@ -606,17 +585,16 @@ export default function ArticleFiscaliteThailande() {
           8. Ce qu&apos;il faut retenir
         </h2>
         <ul className="space-y-3 mb-6 pl-4 border-l-2 border-emerald-500/40 text-gray-400 text-sm">
-          <li><strong className="text-white">Les 180 jours sont le seul déclencheur.</strong> Ni le visa, ni la nationalité, ni le lieu de vos clients n&apos;entrent en compte.</li>
-          <li><strong className="text-white">Seuls les revenus rapatriés sont visés.</strong> La Thaïlande n&apos;impose pas le revenu mondial.</li>
+          <li><strong className="text-white">La résidence fiscale commence à 180 jours cumulés ou plus</strong> dans l&apos;année civile, selon le droit thaïlandais. Le visa ne remplace pas cette analyse.</li>
+          <li><strong className="text-white">La source du revenu compte.</strong> Les revenus de source thaïlandaise et ceux de source étrangère ne suivent pas les mêmes conditions. L&apos;absence de virement vers la Thaïlande ne garantit pas une absence d&apos;impôt.</li>
           <li><strong className="text-white">Les retraités français sont protégés par la convention</strong> — mais doivent pouvoir le prouver, documents traduits à l&apos;appui.</li>
           <li><strong className="text-white">Les freelances sont dans la zone grise</strong>, et ce sont eux qui ont le plus à gagner à consulter.</li>
           <li><strong className="text-white">La réforme assouplissante n&apos;existe pas encore.</strong> Ne planifiez rien dessus.</li>
         </ul>
         <p>
-          Et si vous n&apos;en êtes pas encore là, sachez que la question fiscale n&apos;intervient
-          qu&apos;après l&apos;obtention du visa : le dossier consulaire, lui, se joue sur{' '}
+          Anticipez les questions fiscales avant votre installation, séparément du dossier consulaire. Pour le visa, commencez notamment par{' '}
           <Link href="/blog/fonds-bancaires-visa-dtv" className="text-emerald-400 hover:underline font-medium">
-            la preuve financière des 500 000 THB
+            la preuve financière demandée par votre poste consulaire
           </Link>
           , qui relève d&apos;une logique entièrement différente.
         </p>

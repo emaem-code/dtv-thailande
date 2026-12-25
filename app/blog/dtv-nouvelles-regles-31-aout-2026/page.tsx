@@ -798,7 +798,7 @@ export default function ArticleNouvellesReglesDTV() {
           THIM aux points de passage à partir d&apos;août 2026. Ce qui est faux, c&apos;est
           d&apos;en conclure que vous risquez un refoulement faute d&apos;avoir installé une
           application. Vous devez soumettre une TDAC — par l&apos;application ou par le web — dans la
-          fenêtre de 24 à 72 heures avant votre arrivée. Comme avant.
+          fenêtre des trois jours précédant votre arrivée, date d&apos;arrivée comprise, selon la <a href="https://tdac.immigration.go.th/manual/en/faq.html" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">FAQ officielle TDAC</a>. Aucun minimum de 24 heures avant l&apos;arrivée n&apos;y est imposé.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-200 mb-3">

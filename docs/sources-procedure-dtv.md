@@ -109,3 +109,37 @@ Poste : Paris. Sources relues le 23 décembre 2026 :
 La liste distingue les pièces professionnelles Workcation des justificatifs de l'organisme et de l'activité Soft Power, tout en conservant les pièces communes. Elle ne publie aucune obligation générale de traduction assermentée ou de légalisation de tous les documents français, ni une économie garantie selon la catégorie. Les conditions de résidence et la compétence territoriale déterminent le poste ; la seule nationalité française ne permet pas d'affirmer un dépôt obligatoire à Paris.
 
 Application : dernières répétitions dans les guides fonds bancaires, dépôt e-Visa et écoles Soft Power. Retrait de l'avantage de traduction non sourcé attribué à un dépôt au Laos ; clarification des pièces communes et du seuil parisien. Dates éditoriales et catalogue alignés au 23 décembre. Les autres informations historiques ou propres à d'autres postes restent hors du périmètre de cette relecture.
+
+
+## Contrôle du 25 décembre 2026 — corrections du brief FAQ et blog
+
+Périmètre : FAQ existante et six guides (fiscalité, fonds bancaires, dépôt e-Visa, TDAC, écoles Soft Power, règles du 31 août). Pas de nouvel article ni de nouvelle question. Les URL, médias, tarifs, règles du formulaire et le film restent inchangés. Les dates éditoriales reflètent les pages réellement retouchées, y compris leurs réponses JSON-LD.
+
+### Paris : pièces, résidence et calendrier
+
+Sources consultées le 25 décembre 2026, juridiction de l'ambassade à Paris :
+- https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/ — préambule, points 3 à 7 et sous-rubriques Workcation, Soft Power et accompagnants.
+- https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/ — compétence territoriale et présence lors de la délivrance ; sections 4 (délais et anticipation) et 7 (refus).
+
+Passages retenus : Paris publie 15 000 euros disponibles sur chacun des trois derniers relevés mensuels, avec recours au garant réservé aux mineurs/accompagnants. Sa liste distingue les pièces d'auto-entrepreneur, les documents de l'organisme Soft Power et les liens familiaux ; l'enfant inscrit en école internationale relève du Non-ED. La liste ne publie ni traduction assermentée universelle de toutes les pièces françaises, ni minimum général de neuf mois de formation. Ces absences ne garantissent pas l'absence de demande complémentaire. L'instruction est annoncée autour de quatre semaines, parfois davantage ; le dépôt est conseillé deux à trois mois avant le départ. Un motif de refus est communiqué par courriel e-Visa, sans garantie de détail exhaustif. La résidence dans la juridiction et la présence lors de la délivrance ne sont pas remplacées par la seule nationalité française.
+
+Application : onze réponses de FAQ et leurs données structurées ; calendrier du guide e-Visa ; limites des généralisations bancaires et scolaires. Le tableau international fondé sur des retours de terrain non sourcés est retiré : ses délais, traductions et historiques ne constituent pas des règles actuelles vérifiées. Le témoignage relatif à l'offre de neuf mois d'une école reste une information commerciale attribuée et datée, pas une exigence consulaire générale. Aucune expérience ni approbation supplémentaire n'est inventée.
+
+### Thaïlande : fiscalité, distincte des conditions du visa
+
+Sources du Revenue Department consultées le 25 décembre 2026 :
+- https://www.rd.go.th/english/37749.html — article 41, trois alinéas (source thaïlandaise, source étrangère et résidence).
+- https://www.rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf — pages 2 à 4 : origine des revenus, année de perception et de résidence, transfert et antériorité à 2024 ; page 6 : conventions et crédit d'impôt.
+
+Le seuil de résidence est de 180 jours cumulés ou plus dans l'année fiscale. Les revenus de source thaïlandaise sont à distinguer des revenus de source étrangère : un paiement sur un compte étranger ne tranche pas la source du revenu. Pour le dispositif visant les revenus étrangers perçus depuis 2024, la résidence lors de l'année de perception et le rapatriement, même ultérieur, comptent. La correction supprime les raccourcis « seuls les virements sont imposables » et « moins de 180 jours exclut toute imposition ». Elle ne détermine pas le traitement individuel d'un freelance ou l'application d'une convention à un dossier particulier.
+
+### Thaïlande : TDAC et THIM
+
+Sources consultées le 25 décembre 2026 :
+- https://tdac.immigration.go.th/manual/en/ — rubriques Who/When Submit, informations à préparer, étapes de soumission/mise à jour et remarques : saisie en anglais, relecture, courriel, téléchargement ; le TDAC n'est pas un visa.
+- https://tdac.immigration.go.th/manual/en/faq.html — fenêtre des trois jours précédant l'arrivée, date d'arrivée comprise ; exceptions, nouvelle soumission à chaque arrivée concernée, numéro de visa et assistance.
+- https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/510559 — communication gouvernementale du 9 juin 2026 présentant Thailand Immigration Management et son intégration au TDAC.
+
+Retrait du minimum inventé de 24 heures avant le vol, du plafond de traitement garanti à 24 heures, des choix de formulaire ou formats de numéro non vérifiés et du basculement automatique supposé du DTV vers l'exemption. THIM n'est pas présenté comme un suivi sanitaire provincial obligatoire. La carte reste une formalité d'arrivée, distincte d'une demande consulaire ; l'ancien exemple de « visa run pour valider un dossier » est retiré. Tutoriel, légendes, sommaire et réponses visibles/JSON-LD sont alignés. Le passage TDAC de l'article du 31 août utilise la même fenêtre officielle.
+
+Limite : ce lot corrige les points identifiés dans le brief ; il ne certifie pas toutes les autres affirmations historiques, commerciales, fiscales ou propres à d'autres postes présentes dans les articles. Les nouveaux articles et ajouts éditoriaux de veille sont réservés au lot suivant.

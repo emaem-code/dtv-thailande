@@ -68,12 +68,14 @@ const groupes: Groupe[] = [
       },
       {
         q: 'Quel est le délai pour obtenir le Visa DTV ?',
-        a: "Comptez 3 à 4 semaines de traitement à l'ambassade de Paris, qui est le poste de dépôt des résidents français depuis le 31 août 2026. Les délais courts que l'on lit encore — 3 à 4 jours ouvrables à Vientiane ou à Kuala Lumpur — ne sont plus accessibles qu'aux personnes résidant effectivement dans ces pays. Ce délai consulaire ne comprend pas la préparation du dossier, qui reste l'étape la plus longue et la plus déterminante.",
+        a: "Paris annonce environ quatre semaines d'instruction, parfois davantage selon l'affluence et les pièces complémentaires demandées. L'ambassade recommande de déposer deux à trois mois avant le départ. La préparation des justificatifs doit donc commencer en amont ; aucun délai d'obtention ne peut être garanti.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/", label: "Source : ambassade de Thaïlande à Paris" },
         lien: { href: '/blog/guide-depot-dossier-evisa-dtv', label: 'Le guide du dépôt sur le portail e-Visa' },
       },
       {
         q: 'Combien coûtent les frais consulaires ?',
-        a: "Environ 350 € à l'ambassade de Paris, le poste qui concerne l'immense majorité des demandeurs francophones depuis le 31 août 2026. Les tarifs plus bas pratiqués à Vientiane (10 000 THB) ou à Kuala Lumpur sont désormais réservés aux résidents de ces pays. Ces frais sont indépendants des honoraires d'une agence et se règlent directement auprès du poste consulaire. À Paris, il faut leur ajouter le coût des traductions assermentées, devenu le deuxième poste de dépense d'un dossier.",
+        a: "Les frais consulaires du DTV sont de 350 € à Paris. Ils sont distincts des honoraires d'accompagnement. Les traductions éventuelles dépendent des pièces et des demandes du poste : la liste parisienne n'impose pas de traduction assermentée systématique de tous les documents français.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
       },
       {
         q: "L'exemption touristique de 60 jours existe-t-elle toujours ?",
@@ -105,8 +107,9 @@ const groupes: Groupe[] = [
       },
       {
         q: "Faut-il 3 ou 6 mois d'historique bancaire ?",
-        a: "L'exigence officielle est de 3 mois, y compris à l'ambassade de Paris qui le publie explicitement. La rumeur des 6 mois provient de dossiers où l'officier a réclamé des relevés complémentaires face à des mouvements inhabituels. Ce qui varie réellement d'une ambassade à l'autre, ce n'est pas la durée mais l'exigence de traduction assermentée.",
-        lien: { href: '/blog/fonds-bancaires-visa-dtv', label: "D'où vient la rumeur des six mois" },
+        a: "Paris demande les trois derniers relevés mensuels, chacun montrant au moins {EUROS} disponibles et non bloqués. Pour un autre poste, vérifiez sa liste et les éventuelles demandes complémentaires : l'exigence parisienne ne doit pas être présentée comme une règle identique partout.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
+        lien: { href: '/blog/fonds-bancaires-visa-dtv', label: 'Les relevés bancaires à préparer selon le poste' },
       },
       {
         q: 'Mes investissements en crypto, PEA ou actions comptent-ils ?',
@@ -132,8 +135,9 @@ const groupes: Groupe[] = [
     questions: [
       {
         q: "Je suis auto-entrepreneur et je n'ai pas d'employeur. Est-ce un problème ?",
-        a: "C'est le profil le plus courant, et aussi celui qui subit le plus de refus quand le dossier est mal construit. L'ambassade s'attend à des fiches de paie classiques. Tout l'enjeu consiste à traduire la réalité d'une micro-entreprise française — Kbis, avis SIRENE, attestations URSSAF, contrats et portfolio — en un dossier lisible pour un officier consulaire.",
-        lien: { href: '/blog/visa-dtv-freelance-auto-entrepreneur', label: 'Les six documents qui remplacent la fiche de paie' },
+        a: "Non : Paris prévoit des justificatifs propres aux auto-entrepreneurs. La liste demande notamment une lettre en français et en anglais décrivant l'activité et les revenus, un profil professionnel nominatif avec photo, l'avis SIRENE, une facture récente et la preuve de son paiement. Le guide détaille ces pièces ; l'absence de fiche de paie n'est pas, à elle seule, un motif d'inéligibilité.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
+        lien: { href: '/blog/visa-dtv-freelance-auto-entrepreneur', label: 'Les justificatifs professionnels demandés par Paris' },
       },
       {
         q: 'Mes revenus sont irréguliers. Est-ce rédhibitoire ?',
@@ -141,7 +145,8 @@ const groupes: Groupe[] = [
       },
       {
         q: 'Faut-il faire traduire mes documents en anglais ?',
-        a: "Oui, et c'est devenu un poste de dépense à part entière. L'ambassade de Paris, où déposent désormais les résidents français, exige des traductions assermentées : ce n'est plus un critère d'arbitrage entre ambassades, puisque le choix n'existe plus. Le seul levier restant est de réduire le volume à traduire. Demander à votre banque une attestation de solde rédigée en anglais, ou télécharger vos relevés directement en anglais chez Revolut, N26 ou Wise, évite de faire traduire trois mois de relevés ligne à ligne.",
+        a: "Cela dépend des pièces et des consignes du poste. La liste DTV de Paris prévoit une lettre d'activité en français et en anglais pour les auto-entrepreneurs, mais pas la traduction assermentée systématique de tous les documents français. Vérifiez le besoin pour chaque pièce avant d'engager des frais ; une demande complémentaire peut préciser ce qui est attendu.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
       },
     ],
   },
@@ -157,8 +162,9 @@ const groupes: Groupe[] = [
     onglet: 'Soft Power',
     questions: [
       {
-        q: "Comment être certain que l'école choisie ne fera pas annuler mon visa ?",
-        a: "Il existe un critère binaire : l'établissement doit pouvoir vous produire deux documents, sa licence commerciale DBD et son accréditation ministérielle. Une école qui hésite, tarde ou refuse de les fournir doit être écartée immédiatement. Le risque d'un établissement fantôme n'est pas un simple refus de visa mais une interdiction de territoire.",
+        q: "Comment vérifier les documents de l'école choisie ?",
+        a: "Aucun document d'école ne garantit l'obtention ou le maintien d'un visa. Je vérifie les agréments de l'établissement et j'écarte les écoles non homologuées. Pour le dossier Soft Power, Paris demande notamment la lettre d'acceptation, l'identité du signataire, le registre de commerce ou la licence de l'organisme et la preuve du paiement. La décision reste celle des autorités.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
         lien: { href: '/blog/visa-dtv-soft-power-ecoles', label: 'Reconnaître une école certifiée' },
       },
       {
@@ -187,16 +193,18 @@ const groupes: Groupe[] = [
       {
         q: "Mon partenaire et moi sommes pacsés. Le visa s'étend-il à mon conjoint ?",
         a: "Non, et c'est le piège le plus coûteux de cette voie. Le droit thaïlandais ne reconnaît que le mariage civil : une demande de statut accompagnant fondée sur un PACS ou un concubinage est rejetée. Il existe cependant une stratégie parfaitement légale consistant à monter des dossiers individuels synchronisés.",
-        lien: { href: '/blog/visa-dtv-couple-famille-pacs', label: 'Les unions reconnues et la double légalisation' },
+        lien: { href: '/blog/visa-dtv-couple-famille-pacs', label: 'Les liens familiaux et les justificatifs à préparer' },
       },
       {
         q: "Jusqu'à quel âge mes enfants peuvent-ils être rattachés ?",
-        a: "Les enfants légitimes de moins de 20 ans peuvent obtenir un DTV en tant que personnes à charge du demandeur principal. Au-delà de cet âge, l'enfant doit constituer son propre dossier et remplir lui-même les conditions d'éligibilité.",
+        a: "Paris prévoit le DTV accompagnant pour les enfants de moins de 20 ans, sur justificatif du lien familial avec le titulaire. Sa liste précise toutefois qu'un enfant inscrit dans une école internationale doit demander un visa Non-immigrant ED, et non un DTV. Préparez le dossier selon la scolarité prévue, en lien avec l'établissement.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
         lien: { href: '/blog/visa-dtv-couple-famille-pacs', label: 'Le dossier des enfants, pièce par pièce' },
       },
       {
-        q: 'Faut-il justifier 500 000 THB par personne ?',
-        a: "Oui, et c'est la confusion la plus répandue comme la plus coûteuse. Le seuil de 500 000 THB s'apprécie par personne rattachée à la demande : un couple marié avec deux enfants doit justifier de 2 000 000 THB, pas de 500 000. L'ambassade de Paris applique cette règle strictement. Les fonds peuvent être réunis sur le compte du demandeur principal, mais leur montant doit couvrir tout le foyer. Ce que le mariage change n'est donc pas la somme, mais la nature du dossier : le conjoint et les enfants de moins de 20 ans déposent comme personnes à charge et n'ont pas à justifier de leur propre activité éligible. Un couple pacsé ou en concubinage n'a pas accès à ce rattachement, et chaque adulte doit monter un dossier complet, activité comprise.",
+        q: "Quel montant faut-il justifier pour un DTV en famille à Paris ?",
+        a: "Pour un dépôt à Paris, retenez {EUROS} par demandeur sur chacun des trois derniers relevés mensuels, et non une conversion du seuil national en bahts. Paris réserve le recours à un garant aux mineurs et aux demandeurs DTV accompagnants. Si les fonds du foyer sont regroupés, faites confirmer les justificatifs attendus pour chaque dossier. Le rattachement familial ne supprime pas la preuve financière.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/", label: "Source : ambassade de Thaïlande à Paris" },
         lien: { href: '/blog/visa-dtv-couple-famille-pacs', label: 'Le calcul des fonds, foyer par foyer' },
       },
     ],
@@ -214,13 +222,15 @@ const groupes: Groupe[] = [
     questions: [
       {
         q: 'Peut-on demander le Visa DTV depuis la Thaïlande ?',
-        a: "Non. Le DTV se dépose exclusivement auprès d'une ambassade ou d'un consulat de Thaïlande à l'étranger, via le système e-Visa — et, depuis le 31 août 2026, auprès du poste de votre pays de nationalité ou de résidence légale. Il n'existe aucune conversion sur place depuis un autre statut. Une personne installée en Thaïlande sous exemption doit donc rentrer en France pour déposer : un aller-retour dans un pays voisin ne suffit plus.",
+        a: "Le dépôt e-Visa est une démarche en ligne, mais cela ne permet pas de l'effectuer depuis n'importe où. Paris réserve les demandes aux résidents de sa juridiction et exige leur présence dans cette juridiction lors de la délivrance. Pour une personne déjà en Thaïlande, un retour en France ne règle donc pas automatiquement la question de la résidence et de ses justificatifs : il faut clarifier sa situation avec le poste compétent.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/", label: "Source : ambassade de Thaïlande à Paris" },
         lien: { href: '/blog/guide-depot-dossier-evisa-dtv', label: 'Le fonctionnement du portail e-Visa' },
       },
       {
         q: 'Quelle ambassade choisir pour déposer ma demande ?',
-        a: "La question ne se pose pratiquement plus. Depuis le 31 août 2026, la demande doit être déposée dans votre pays de nationalité ou de résidence légale : l'ambassade de Paris pour un Français résidant en France, Berne pour un Suisse, Bruxelles pour un Belge. Les postes de Vientiane, Kuala Lumpur ou Phnom Penh restent ouverts, mais uniquement aux personnes qui résident effectivement dans ces pays et peuvent le prouver. L'arbitrage entre délai, frais consulaires et exigences de traduction appartient au passé.",
-        lien: { href: '/blog/fonds-bancaires-visa-dtv', label: 'Qui peut déposer où, poste par poste' },
+        a: "Le poste dépend de votre résidence et de ses conditions de recevabilité, pas d'un simple choix de délai ou de tarif. Paris couvre la France, Monaco et l'Algérie. La nationalité française ne suffit pas à résoudre un dossier d'expatrié sans justificatif de résidence récent : faites confirmer votre recevabilité avant de déposer. Pour les autres pays, consultez la liste du poste correspondant.",
+        source: { href: "https://www.thaiembassy.fr/fr/visa-rdv/infos-generales/", label: "Source : ambassade de Thaïlande à Paris" },
+        lien: { href: '/blog/fonds-bancaires-visa-dtv', label: 'La preuve financière et les conditions du poste' },
       },
       {
         q: 'Un refus antérieur ou un dépassement de séjour bloque-t-il ma demande ?',
@@ -285,7 +295,8 @@ const groupes: Groupe[] = [
     questions: [
       {
         q: 'Vais-je payer des impôts en Thaïlande avec le Visa DTV ?',
-        a: "Le DTV ne fait pas de vous un résident fiscal. Vous ne le devenez qu'en séjournant plus de 180 jours en Thaïlande sur une année civile, et l'imposition ne porte que sur les revenus que vous y rapatriez. La convention franco-thaïlandaise protège par ailleurs certaines catégories de revenus, notamment les pensions publiques françaises.",
+        a: "Le DTV ne détermine pas, à lui seul, votre fiscalité. Le Code fiscal retient 180 jours ou plus de présence cumulée sur une année pour la résidence fiscale thaïlandaise. Il distingue ensuite revenus de source thaïlandaise et revenus étrangers : l'imposition ne se résume pas aux virements vers la Thaïlande. La source du revenu, les conditions de rapatriement et la convention fiscale applicable doivent être examinées selon votre situation.",
+        source: { href: "https://www.rd.go.th/english/37749.html", label: "Source : Revenue Department, article 41 du Code fiscal" },
         lien: { href: '/blog/fiscalite-thailande-expatries-residence-fiscale', label: 'Retraités, freelances, propriétaires : le guide' },
       },
       {

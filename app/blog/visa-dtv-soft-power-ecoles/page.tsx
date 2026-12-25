@@ -57,7 +57,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-10",
-  "dateModified": "2026-12-23"
+  "dateModified": "2026-12-25"
 };
 
 // ─── SCHEMA FAQ JSON-LD ───────────────────────────────────────────────────────
@@ -70,7 +70,7 @@ const faqSchema = {
       name: "Combien d'heures de cours sont obligatoires pour le DTV ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Il n'y a pas de volume horaire légal strict, mais le format aujourd'hui attendu par les ambassades est un cursus de 9 mois, soit une trentaine de séances à répartir librement sur la période. Comptez environ 37 500 THB pour un programme de cuisine certifié incluant les documents consulaires.",
+        text: "La liste DTV publiée par Paris ne fixe pas un minimum général de neuf mois ni un nombre uniforme de séances. Vérifiez le programme réel, la présence prévue et les documents de l'organisme selon votre activité et le poste compétent. La durée d'une offre scolaire n'est pas, à elle seule, une condition consulaire ni une garantie de visa.",
       },
     },
     {
@@ -155,7 +155,7 @@ export default function BlogArticleSoftPower() {
         </h1>
 
         <p className="text-base text-gray-500 mt-4">
-          Lecture : 9 min · Par{' '}
+          Lecture : 9 min · Mis à jour : 25 décembre 2026 · Par{' '}
           <strong className="text-gray-400">Matthieu Moretti</strong>
         </p>
         <PartageArticle slug="visa-dtv-soft-power-ecoles" variant="entete" />
@@ -429,24 +429,19 @@ export default function BlogArticleSoftPower() {
           et le <strong>Department of Business Development (DBD)</strong>.
         </p>
         <p className="mb-6">
-          Si vous soumettez une lettre provenant d'une organisation non reconnue, le refus est immédiat.
-          Pire, si le pot aux roses est découvert après coup, votre visa est révoqué et vous vous exposez à
-          une interdiction de territoire de plusieurs années.
+          Des documents inexacts ou une activité qui ne correspond pas au projet déclaré mettent le dossier en difficulté. Vérifiez l&apos;identité de l&apos;organisme, ses autorisations pertinentes et le programme proposé ; ces contrôles ne garantissent pas la décision consulaire.
         </p>
 
-        <h3 className="text-xl font-bold text-white mt-8 mb-3">Les deux documents à réclamer avant de payer</h3>
+        <h3 className="text-xl font-bold text-white mt-8 mb-3">Les documents et le programme à vérifier avant de payer</h3>
         <p className="mb-4">
-          La vérification ne se fait pas sur l'apparence du site, mais sur deux pièces que toute
-          école légitime vous transmettra sans discuter :
+          La <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">liste DTV de Paris</a> demande notamment la lettre d&apos;acceptation, l&apos;identité du signataire, le registre de commerce ou la licence de l&apos;organisme et la preuve du paiement. Avant de vous inscrire, vérifiez notamment :
         </p>
         <ul className="space-y-3 mb-5 pl-4 border-l-2 border-gray-800 text-gray-400 text-sm">
           <li>
-            <strong className="text-white">La licence DBD</strong> — l'enregistrement au Department
-            of Business Development, qui prouve l'existence légale de la structure en Thaïlande.
+            <strong className="text-white">L&apos;identité légale de l&apos;organisme</strong> — son enregistrement, ses coordonnées et les licences correspondant à son activité.
           </li>
           <li>
-            <strong className="text-white">L'accréditation du Ministère de l'Éducation</strong> —
-            celle qui donne valeur consulaire à la lettre d'acceptation.
+            <strong className="text-white">Le programme et les engagements écrits</strong> — cours réels, calendrier, conditions de présence, documents remis et remboursement éventuel. Une immatriculation ne garantit pas à elle seule la recevabilité du dossier.
           </li>
         </ul>
         <p className="mb-6">
@@ -461,13 +456,9 @@ export default function BlogArticleSoftPower() {
         </p>
 
         <div className="bg-amber-500/5 border border-amber-500/25 rounded-2xl p-6 mb-6">
-          <p className="text-white font-semibold mb-2">Le seul critère vraiment binaire</p>
+          <p className="text-white font-semibold mb-2">Un point à clarifier avec l&apos;école</p>
           <p className="text-sm text-gray-300 leading-relaxed">
-            Vous n'avez pas besoin d'être expert pour repérer une usine à visas. Posez une seule
-            question : <strong className="text-white">« Dois-je assister aux cours ? »</strong> Si
-            la réponse est non, ou si on vous laisse entendre que la présence est facultative, vous
-            êtes en face d'un intermédiaire qui vend du papier. Une école légitime vous répondra que
-            oui, et vous parlera du registre de présence.
+            Demandez comment les cours se déroulent et comment l&apos;école peut attester votre participation. Un programme réel et documenté doit correspondre à votre projet ; aucune réponse isolée ne suffit à garantir un visa. Ne confondez pas une offre de formation avec la vente de justificatifs sans activité.
           </p>
         </div>
 
@@ -484,17 +475,15 @@ export default function BlogArticleSoftPower() {
           facturant environ 20 000 THB pour 8 à 10 cours ont été acceptés sans difficulté.
         </p>
         <p className="mb-4">
-          Ce qui déclenche un refus n'est pas le prix en soi, c'est l'accréditation manquante ou la
-          lettre d'acceptation fabriquée. Une école certifiée passe ; une école fantôme fait révoquer
-          le visa, quel que soit le montant facturé.
+          Ces exemples historiques ne fixent ni un tarif minimum officiel ni une règle pour les demandes actuelles. Le prix et les agréments de l&apos;école ne suffisent pas à garantir l&apos;acceptation : l&apos;ambassade examine l&apos;ensemble du dossier.
         </p>
         <div className="bg-red-500/5 border border-red-500/30 rounded-2xl p-6">
           <p className="text-white font-semibold mb-3">
-            ⚠️ Mise à jour : le format 6 mois n&apos;existe plus
+            Mise à jour de l&apos;offre de mon ancienne école
           </p>
           <div className="text-sm text-gray-300 leading-relaxed space-y-3">
             <p>
-              Cette question est désormais tranchée. Interrogée directement, l&apos;école où j&apos;ai
+              Il s&apos;agit de l&apos;offre de cet établissement. Interrogée directement, l&apos;école où j&apos;ai
               suivi mon propre cursus m’a confirmé par écrit avoir{' '}
               <strong className="text-white">retiré le programme de 6 mois de son offre</strong> :
               <em className="text-white"> « nous ne proposons actuellement que le programme de
@@ -502,16 +491,10 @@ export default function BlogArticleSoftPower() {
               mais il n&apos;est plus commercialisé.
             </p>
             <p>
-              Le motif est le même que celui qu&apos;elle affichait déjà publiquement : certaines
-              ambassades privilégient ou réclament désormais des programmes plus longs. Ce n&apos;est
-              pas un argument commercial — une école n&apos;a aucun intérêt à compliquer la vie de ses
-              élèves.
+              L&apos;école explique ce choix par les attentes de certains postes. C&apos;est son retour d&apos;expérience, pas une durée minimale universelle publiée par les autorités. La <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">liste parisienne des pièces Soft Power</a> ne fixe pas un minimum général de neuf mois.
             </p>
             <p>
-              <strong className="text-white">Concrètement : si vous déposez aujourd&apos;hui, le
-              format de référence est le cursus de 9 mois.</strong> Les dépôts à 20 000 THB évoqués
-              plus haut restent des faits — ils datent du premier semestre 2026, quand ce format
-              existait encore. Ils ne constituent plus une option disponible.
+              <strong className="text-white">Pour votre dossier, vérifiez le programme choisi et le poste compétent.</strong> Les anciens dépôts décrits plus haut restent des exemples datés. Le retrait d&apos;un forfait dans une école ne signifie pas que les programmes de six mois ont disparu partout.
             </p>
           </div>
         </div>
@@ -570,7 +553,9 @@ export default function BlogArticleSoftPower() {
         </div>
 
         <p className="mb-4">
+
           <strong>Workcation et Soft Power demandent des justificatifs différents.</strong> Il faut choisir la voie correspondant à votre activité réelle, sans supposer qu&apos;elle évite automatiquement des traductions.
+
         </p>
         <p className="mb-4">
           Pour la voie Soft Power, la <a href="https://www.thaiembassy.fr/fr/visa-rdv/les-types-de-visa-et-les-documents-necessaires/dtv/" target="_blank" rel="noopener noreferrer" className="text-orange-500 hover:underline">liste de Paris</a> demande les justificatifs de l&apos;organisme et de l&apos;activité, avec les pièces communes du DTV. Elle ne permet pas de fixer un nombre systématique de pages à traduire. Les besoins et le coût des traductions dépendent des documents et des consignes du poste, pas d&apos;un forfait obligatoire appliqué à tous les dossiers.
@@ -617,7 +602,7 @@ export default function BlogArticleSoftPower() {
         <p className="mb-4">
           Pour la voie Soft Power, je propose un{' '}
           <strong>package global à {prix(tarif('essentielle', true))}</strong> sur la base d&apos;un
-          cursus de 9 mois — le format aujourd&apos;hui recommandé. Voici exactement ce que comprend
+          cursus de 9 mois proposé dans cette offre, sans en faire une durée minimale consulaire. Voici ce que comprend
           cette différence tarifaire :
         </p>
         <div className="bg-amber-500/5 border border-amber-500/30 rounded-xl p-5 mb-5">

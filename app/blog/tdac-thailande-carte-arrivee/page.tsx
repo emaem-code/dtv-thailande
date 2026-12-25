@@ -13,7 +13,7 @@ import PhotoAuteur from '../../components/PhotoAuteur';
 // ─── 1. MÉTADONNÉES SEO OPTIMISÉES (NEXT.JS) ─────────────────────────────────
 export const metadata: Metadata = {
   title: "Formulaire TDAC Thaïlande en français : comment le remplir",
-  description: "Le TDAC est gratuit et obligatoire avant d'entrer en Thaïlande. Quand le remplir, chaque champ traduit en français, et comment reconnaître les sites qui vous le facturent.",
+  description: "Le TDAC est gratuit et obligatoire avant d'entrer en Thaïlande. Quand le remplir, les informations à préparer en français, et comment reconnaître les sites qui vous le facturent.",
   alternates: {
     canonical: 'https://dtv-thailande.fr/blog/tdac-thailande-carte-arrivee',
   },
@@ -38,7 +38,7 @@ const articleSchema = {
     "@id": "https://dtv-thailande.fr/blog/tdac-thailande-carte-arrivee"
   },
   "headline": "TDAC Thaïlande 2026 : Guide Complet de la Carte d'Arrivée Numérique",
-  "description": "Le guide étape par étape pour remplir le nouveau formulaire TDAC obligatoire pour entrer en Thaïlande. Évitez les blocages à l'embarquement.",
+  "description": "Préparer le TDAC dans la fenêtre officielle, conserver la confirmation et distinguer la carte d'arrivée du visa.",
   "image": "https://dtv-thailande.fr/images/blog/tdac-thailande-carte-arrivee.jpg",  
   "author": {
     "@type": "Person",
@@ -55,7 +55,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-09",
-  "dateModified": "2026-07-23"
+  "dateModified": "2026-12-25"
 };
 
 // ─── 3. SCHEMA FAQ JSON-LD (BOOSTÉ À 5 QUESTIONS) ───────────────────────────
@@ -76,7 +76,7 @@ const faqSchema = {
       name: "Combien de temps à l'avance doit-on remplir le TDAC ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Il est fortement recommandé de soumettre votre demande TDAC entre 72 heures et 24 heures avant l'heure prévue de votre vol pour éviter tout stress à l'aéroport.",
+        text: "Soumettez le TDAC dans les trois jours précédant votre arrivée en Thaïlande, date d'arrivée comprise. Cette fenêtre se calcule sur l'arrivée, pas sur le départ du vol ; aucun minimum de 24 heures n'est publié dans la FAQ officielle.",
       },
     },
     {
@@ -84,7 +84,7 @@ const faqSchema = {
       name: "L'application THIM remplace-t-elle le TDAC ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Non, l'application THIM ne remplace pas le TDAC. THIM est un outil complémentaire de suivi sanitaire et d'enregistrement local, tandis que le TDAC est la déclaration officielle d'immigration nécessaire pour franchir la frontière.",
+        text: "THIM signifie Thailand Immigration Management. Cette plateforme de l'Immigration intègre le TDAC ; ce n'est pas un outil sanitaire provincial distinct. La carte d'arrivée peut être préparée sur le portail officiel, sans affirmer une obligation d'installer l'application.",
       },
     },
     {
@@ -100,7 +100,7 @@ const faqSchema = {
       name: "Que faire si mon QR Code TDAC ne scanne pas à l'aéroport ?",
       acceptedAnswer: {
         '@type': 'Answer',
-        text: "Pas de panique. Si le scanner automatique rencontre un problème technique, présentez l'email de confirmation officiel reçu lors de votre inscription ou la version PDF enregistrée hors-ligne sur votre smartphone. Les agents de l'immigration peuvent effectuer une recherche manuelle avec votre numéro de passeport.",
+        text: "Présentez la confirmation reçue par courriel ou téléchargée, avec votre passeport, et demandez l'aide d'un agent. Si la confirmation manque avant le voyage, utilisez l'assistance du portail officiel. Aucun délai de validation manuelle immédiate n'est garanti.",
       },
     }
   ],
@@ -131,7 +131,9 @@ export default function BlogArticleTdac() {
         </h1>
 
         <p className="text-base text-gray-500 mt-4">
-          Lecture : 11 min · Mis à jour : 23 Juillet 2026 · Par <strong className="text-gray-400">Matthieu Moretti</strong>
+
+          Lecture : 11 min · Mis à jour : 25 décembre 2026 · Par <strong className="text-gray-400">Matthieu Moretti</strong>
+
         </p>
         <PartageArticle slug="tdac-thailande-carte-arrivee" variant="entete" />
       </header>
@@ -139,10 +141,10 @@ export default function BlogArticleTdac() {
       {/* ── INTRODUCTION CONFORME (MOTS-CLÉS DANS LES 100 PREMIERS MOTS) ── */}
       <div className="text-lg text-gray-400 mb-12 space-y-5">
         <p>
-          Si vous vous apprêtez à vous envoler pour Bangkok ou Phuket, l’accès au Royaume implique de maîtriser les dernières infrastructures dématérialisées. Que votre projet s’appuie sur un <strong>Visa DTV, l’exemption touristique, ou les Visa Runs en Thaïlande</strong>, les règles viennent de changer radicalement. L’ancien système d’immigration papier cède définitivement sa place à une obligation entièrement numérique : le <strong className="text-white">TDAC (Thailand Digital Arrival Card)</strong>.
+          Pour préparer votre arrivée en Thaïlande, le <strong className="text-white">TDAC (Thailand Digital Arrival Card)</strong> rassemble les informations d&apos;identité, de voyage et de séjour. Cette carte numérique concerne notamment les voyageurs avec un DTV et ceux entrant en exemption ; elle ne remplace pas leur visa ou leur droit au séjour.
         </p>
         <p>
-          Désormais, aucun voyageur international ne peut franchir les portes de l’immigration sans présenter le précieux QR Code généré par cette plateforme. Pour les détenteurs de visas longue durée comme pour les vacanciers, voici le tutoriel pas-à-pas pour éliminer tout risque de refus d’embarquement à l’aéroport.
+          Ce guide vous aide à préparer les informations demandées, à utiliser le portail gratuit et à retrouver votre confirmation avant le départ. Le TDAC ne garantit ni l&apos;embarquement ni l&apos;admission sur le territoire.
         </p>
       </div>
 
@@ -151,11 +153,11 @@ export default function BlogArticleTdac() {
         <h2 className="text-xl font-bold text-white mb-4">Au programme de ce guide :</h2>
         <ul className="space-y-3">
           <li><a href="#qu-est-ce-que-le-tdac" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">1. Qu’est-ce que le TDAC et qui est concerné ?</a></li>
-          <li><a href="#tutoriel-etape-par-etape" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">2. Tutoriel pas-à-pas : Les champs exacts du formulaire</a></li>
-          <li><a href="#liaison-visa-dtv" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">3. Titulaires de Visa DTV : La manipulation obligatoire</a></li>
+          <li><a href="#tutoriel-etape-par-etape" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">2. Tutoriel pas-à-pas : les informations à préparer</a></li>
+          <li><a href="#liaison-visa-dtv" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">3. TDAC et visa DTV : deux documents distincts</a></li>
           <li><a href="#focus-app-thim" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">4. Focus sur l’application THIM : Remplace-t-elle le TDAC ?</a></li>
           <li><a href="#voyages-multiples" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">5. Voyages multi-destinations et excursions : La règle d’or</a></li>
-          <li><a href="#entrees-terrestres-laos" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">6. Visa Run et frontières terrestres : Le cas du Laos</a></li>
+          <li><a href="#entrees-terrestres-laos" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">6. Frontières terrestres : le cas du Laos</a></li>
           <li><a href="#pieges-eviter" className="text-sky-400 hover:text-sky-300 hover:underline transition-colors text-sm md:text-base">7. Attention aux faux sites payants (Red Flags)</a></li>
         </ul>
       </nav>
@@ -172,17 +174,17 @@ export default function BlogArticleTdac() {
           ⚠️ Qui doit impérativement le remplir ?
         </p>
         <p className="mb-4">
-          Tous les voyageurs internationaux arrivant par voie aérienne, maritime ou terrestre sont soumis à cette règle. Que vous veniez pour des vacances de courte durée ou que vous soyez un résident permanent sous pavillon <strong>Visa DTV</strong>, vous devez vous plier à cette formalité à chaque nouvelle entrée physique sur le territoire thaïlandais.
+          Les voyageurs non thaïlandais entrant par voie aérienne, maritime ou terrestre sont concernés, y compris les titulaires d&apos;un DTV. La <a href="https://tdac.immigration.go.th/manual/en/faq.html" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">FAQ officielle</a> précise les exceptions, notamment le transit sans passage à l&apos;immigration et certains voyages avec un Border Pass. Un nouveau TDAC est requis à chaque nouvelle entrée concernée.
         </p>
       </section>
 
       {/* ── SECTION 2 ENRICHIE (CHAMPS EXACTS EN ANGLAIS & DÉLAIS) ── */}
       <section className="mb-12">
         <h2 id="tutoriel-etape-par-etape" className="text-2xl font-bold text-white mb-4 scroll-mt-24">
-          2. Tutoriel pas-à-pas : Les champs exacts du formulaire
+          2. Tutoriel pas-à-pas : les informations à préparer
         </h2>
         <p className="mb-4">
-          Le formulaire doit idéalement être complété entre <strong>72 heures et 24 heures avant votre départ</strong>. L’accès se fait via le portail officiel de l’immigration. Pour vous éviter toute confusion lors de la saisie, voici la description textuelle exhaustive, champ par champ, des intitulés officiels en anglais :
+          Le TDAC se remplit dans les <strong>trois jours précédant l&apos;arrivée en Thaïlande, date d&apos;arrivée comprise</strong>, selon la <a href="https://tdac.immigration.go.th/manual/en/faq.html" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">fenêtre officielle de soumission</a>. Il n&apos;y a pas de minimum de 24 heures avant le vol. Les champs se renseignent en anglais sur le portail officiel ; préparez les informations suivantes.
         </p>
         <figure className="my-8">
           <Image
@@ -193,23 +195,23 @@ export default function BlogArticleTdac() {
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            À remplir entre 72 et 24 heures avant le vol. Le champ « Purpose of Visit » est celui qui fait dérailler les dossiers DTV.
+            Calculez la fenêtre de soumission à partir de l'arrivée en Thaïlande, pas du départ de votre vol.
           </figcaption>
         </figure>
         
         <div className="space-y-6 bg-[#111111] p-6 rounded-2xl border border-white/5 text-sm">
           <div>
-            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Étape 1 : Personal Information (Informations Personnelles)</p>
+            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Identité et passeport</p>
             <ul className="list-disc pl-5 space-y-1.5 text-gray-400">
-              <li><strong className="text-white">Passport Number :</strong> Renseignez votre numéro de passeport sans espace. Le document doit avoir plus de 6 mois de validité.</li>
-              <li><strong className="text-white">Nationality :</strong> Sélectionnez votre pays émetteur (ex: French).</li>
+              <li><strong className="text-white">Passport Number :</strong> Recopiez le numéro du passeport utilisé pour le voyage et vérifiez les données récupérées par lecture automatique.</li>
+              <li><strong className="text-white">Nationality :</strong> Sélectionnez votre nationalité telle qu’elle figure sur le passeport.</li>
               <li><strong className="text-white">Full Name :</strong> Renseignez votre nom de famille (Surname) et vos prénoms (Given Names) exactement comme ils apparaissent sur la bande MRZ en bas de votre passeport.</li>
-              <li><strong className="text-white">Date of Birth :</strong> Indiquez votre date de naissance au format imposé (JJ/MM/AAAA).</li>
+              <li><strong className="text-white">Date of Birth :</strong> Indiquez votre date de naissance dans le format demandé par le formulaire.</li>
             </ul>
           </div>
 
           <div>
-            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Étape 2 : Travel Details (Détails du Voyage)</p>
+            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Voyage et arrivée</p>
             <ul className="list-disc pl-5 space-y-1.5 text-gray-400">
               <li><strong className="text-white">Flight Number / Vehicle Code :</strong> Saisissez le numéro exact de votre vol (ex: TG931) ou le code du transport terrestre si vous passez une frontière.</li>
               <li><strong className="text-white">Date of Arrival :</strong> Votre date d’atterrissage ou d’entrée physique prévue en Thaïlande.</li>
@@ -218,29 +220,29 @@ export default function BlogArticleTdac() {
           </div>
 
           <div>
-            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Étape 3 : Visa &amp; Purpose of Visit (Motif du Séjour - Point Critique DTV)</p>
+            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Visa et motif du séjour</p>
             <p className="text-gray-400 mb-3 leading-relaxed">
-              C’est le cœur du formulaire qui pose le plus de problèmes aux utilisateurs sur les forums de discussion.
+              Préparez votre e-Visa et choisissez les options correspondant à votre situation réelle. Les libellés du portail peuvent évoluer : ne sélectionnez pas une option uniquement parce qu&apos;elle est citée dans un ancien tutoriel.
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-gray-400">
-              <li><strong className="text-white">Visa Type :</strong> Si vous entrez sous le régime général de l’exemption, sélectionnez <em>« Exemption »</em>. Si vous êtes titulaire d’un visa longue durée, sélectionnez obligatoirement <em>« Visa »</em>.</li>
-              <li><strong className="text-white">Visa Number / e-Visa Reference :</strong> Pour les détenteurs du Visa DTV, vous devez reporter ici le numéro de certificat à 10 ou 12 chiffres présent sur votre document PDF officiel reçu par email.</li>
-              <li><strong className="text-white">Purpose of Visit :</strong> C’est ici qu’il faut être précis. Pour un touriste classique, choisissez <em>« Tourism »</em>. Pour un détenteur de Visa DTV entrant dans le cadre du volet professionnel, vous devez sélectionner l’intitulé exact <strong>« Workcation / Digital Nomad »</strong> pour aligner votre déclaration avec les bases consulaires.</li>
+              <li><strong className="text-white">Votre situation :</strong> Gardez votre document e-Visa à portée de main si vous en détenez un.</li>
+              <li><strong className="text-white">Visa Number :</strong> Lorsqu’il est demandé, recopiez le numéro figurant sur votre e-Visa, en respectant ses caractères.</li>
+              <li><strong className="text-white">Purpose of Visit :</strong> Indiquez le motif réel de votre séjour parmi les choix proposés. En cas de doute sur une option, utilisez l’aide du portail avant de valider.</li>
             </ul>
           </div>
 
           <div>
-            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Étape 4 : Address in Thailand (Votre adresse locale)</p>
+            <p className="text-amber-400 font-bold uppercase tracking-wider text-xs mb-2">Hébergement en Thaïlande</p>
             <ul className="list-disc pl-5 space-y-1.5 text-gray-400">
-              <li><strong className="text-white">Accommodation Type :</strong> Sélectionnez le type de logement (Hotel, Condo, Private Residence).</li>
-              <li><strong className="text-white">Full Address &amp; Province :</strong> Indiquez l’adresse complète de votre premier lieu de résidence. Le système utilise un menu déroulant pour la Province et le District : veillez à orthographier correctement le nom de votre hôtel ou résidence pour le retrouver facilement.</li>
+              <li><strong className="text-white">Accommodation Type :</strong> Sélectionnez le type de logement proposé par le formulaire qui correspond à votre réservation.</li>
+              <li><strong className="text-white">Full Address &amp; Province :</strong> Préparez l’adresse de votre hébergement, sa province et son district, à partir de votre réservation.</li>
             </ul>
           </div>
 
           <div className="pt-4 border-t border-gray-800">
-            <p className="text-white font-bold mb-1">⏱️ Quel est le délai de traitement pour recevoir le QR Code ?</p>
+            <p className="text-white font-bold mb-1">Vérifier, soumettre et conserver la confirmation</p>
             <p className="text-gray-400 leading-relaxed">
-              La plateforme gouvernementale s’appuie sur un système d’automatisation complet. Si vos données concordent avec votre document d’identité, <strong>la génération du QR Code TDAC est quasi-instantanée</strong>. Le document PDF officiel s’affiche directement à l’écran et une copie de sauvegarde vous est envoyée par email dans la foulée. Dans de rares cas de vérification manuelle (reflets sur la photo du passeport, adresse mal reconnue), le délai peut s’étendre jusqu’à <strong>24 heures maximum</strong>. Ne tentez pas de remplir le document à la hâte dans la file d’attente de l’enregistrement à l’aéroport.
+              Complétez la déclaration sanitaire si le portail vous la demande, puis relisez l&apos;aperçu, renseignez votre e-mail et soumettez. Le <a href="https://tdac.immigration.go.th/manual/en/" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">manuel officiel</a> prévoit de télécharger la carte et d&apos;en conserver la copie reçue par courriel. Il ne garantit pas un délai maximal de 24 heures. Si la confirmation manque, vérifiez vos indésirables puis contactez l&apos;assistance indiquée sur le portail.
             </p>
           </div>
         </div>
@@ -249,10 +251,10 @@ export default function BlogArticleTdac() {
       {/* ── SECTION 3 ── */}
       <section className="mb-12">
         <h2 id="liaison-visa-dtv" className="text-2xl font-bold text-white mb-4 scroll-mt-24">
-          3. Titulaires de Visa DTV : La manipulation obligatoire
+          3. TDAC et visa DTV : deux documents distincts
         </h2>
         <p className="mb-4">
-          C’est le point critique qui cause le plus de sueurs froides aux douanes de Phuket et de Suvarnabhumi. Si vous possédez un <Link href="/blog/fonds-bancaires-visa-dtv" className="text-emerald-400 hover:underline font-medium">Visa DTV (Destination Thailand Visa)</Link>, vous devez impérativement lier vos documents dans la section dédiée.
+          Le <strong>TDAC est une déclaration d&apos;arrivée, pas un visa</strong>. Il ne remplace donc pas votre DTV. Préparez votre passeport, votre e-Visa et la confirmation TDAC pour le contrôle, conformément au <a href="https://tdac.immigration.go.th/manual/en/" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">rappel du manuel officiel</a>.
         </p>
         <figure className="my-8">
           <Image
@@ -263,11 +265,11 @@ export default function BlogArticleTdac() {
             className="rounded-2xl border border-white/10"
           />
           <figcaption className="mt-3 text-sm text-gray-500">
-            Sans le numéro de votre e-Visa DTV dans le formulaire, le système vous enregistre comme simple touriste — et le tampon suit.
+            Le TDAC et l'e-Visa ont des fonctions distinctes : conservez les deux documents pour votre arrivée.
           </figcaption>
         </figure>
         <p className="mb-4">
-          Si vous omettez de renseigner votre numéro de e-Visa DTV dans le formulaire numérique, le système de l’immigration vous enregistrera par défaut comme un simple touriste en exemption de visa. À l’arrivée, le douanier se basera sur la fiche informatique générée par le TDAC et risquera de vous tamponner pour une durée réduite au lieu des 180 jours légaux dus à votre précieux statut de résident longue durée.
+          Ne supposez pas qu&apos;une erreur de TDAC transforme automatiquement votre DTV en exemption : ce mécanisme n&apos;est pas établi par les consignes officielles consultées. Corrigez les données erronées selon les possibilités du portail et présentez votre DTV lors du contrôle. Vérifiez ensuite la durée de séjour effectivement accordée avant de quitter le guichet.
         </p>
       </section>
 
@@ -277,10 +279,10 @@ export default function BlogArticleTdac() {
           4. Focus sur l’application THIM : Remplace-t-elle le TDAC ?
         </h2>
         <p className="mb-4">
-          Une rumeur persistante sur les forums d’expatriés sème la confusion : l’application <strong className="text-white">THIM (Thailand Health and Immigration Monitor)</strong> serait en train de remplacer le TDAC. <strong className="text-amber-400"> C’est une interprétation erronée de la réglementation.</strong>
+          <strong className="text-white">THIM signifie Thailand Immigration Management.</strong> La <a href="https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/510559" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">présentation gouvernementale du 9 juin 2026</a> décrit une plateforme de l&apos;Immigration intégrant notamment le TDAC et des informations de voyage et d&apos;hébergement.
         </p>
         <p className="mb-4">
-          L’application THIM est un outil complémentaire de suivi local. Elle sert principalement à l’enregistrement des adresses résidentielles prolongées et à la vérification des protocoles de santé publique à l’arrivée dans certaines provinces spécifiques. Elle ne se substitue en aucun cas au TDAC, qui reste la seule et unique carte d’arrivée officielle reconnue au niveau national pour franchir la frontière. Vous devez présenter les deux si les autorités locales de votre province de destination finale l’exigent.
+          THIM n&apos;est donc pas un dispositif sanitaire provincial distinct à présenter en plus du TDAC. Vous pouvez préparer la carte d&apos;arrivée sur le portail officiel ; cette présentation ne permet pas d&apos;affirmer qu&apos;installer l&apos;application est obligatoire pour entrer en Thaïlande.
         </p>
       </section>
 
@@ -291,15 +293,21 @@ export default function BlogArticleTdac() {
         </h2>
 
         <p className="mb-4">
+
           Une question revient quotidiennement sur les groupes d’entraide : <strong className="text-white">si je viens en Thaïlande, que je fais un crochet de quelques jours dans un pays voisin, puis que je reviens, mon TDAC initial est-il toujours valable ?</strong>
+
         </p>
 
         <p className="mb-4">
+
           La réponse est catégorique : <strong className="text-amber-400">non</strong>. La règle d’or est simple : <strong className="text-white">1 entrée = 1 TDAC</strong>.
+
         </p>
 
         <p className="mb-4">
+
           Le système informatique ne considère pas la durée globale de vos vacances, mais uniquement votre passage physique à la frontière avec un numéro de vol précis. À chaque nouvelle entrée, la douane doit trouver un QR Code correspondant à ce jour-là.
+
         </p>
 
         <div className="bg-[#111111] border border-white/5 rounded-2xl p-6 mb-6">
@@ -320,7 +328,7 @@ export default function BlogArticleTdac() {
         <div className="bg-sky-500/5 border border-sky-500/20 rounded-2xl p-5">
           <p className="text-white font-semibold mb-2">L’astuce terrain</p>
           <p className="text-gray-400 text-sm leading-relaxed">
-            Puisque le formulaire ne s’ouvre que dans la fenêtre des 72 heures précédant votre vol, vous devrez obligatoirement le faire depuis l’étranger. Pensez à enregistrer une photo de votre passeport dans les favoris de votre téléphone ou à utiliser un gestionnaire de mots de passe : cela vous permettra de générer votre nouveau TDAC en deux minutes depuis un café, juste avant de filer à l’aéroport.
+            Préparez les informations de votre voyage de retour et remplissez le TDAC dans les trois jours précédant cette arrivée, date d&apos;arrivée comprise. Enregistrez la confirmation sur votre téléphone pour pouvoir la présenter sans connexion.
           </p>
         </div>
       </section>
@@ -328,10 +336,10 @@ export default function BlogArticleTdac() {
       {/* ── SECTION 6 ── */}
       <section className="mb-12">
         <h2 id="entrees-terrestres-laos" className="text-2xl font-bold text-white mb-4 scroll-mt-24">
-          6. Visa Run et frontières terrestres : Le cas du Laos
+          6. Frontières terrestres : le cas du Laos
         </h2>
         <p className="mb-4">
-          Si vous êtes basé à Phuket ou Bangkok et que vous effectuez un <strong>Visa Run à Vientiane (Laos)</strong> pour récupérer ou valider un module de votre dossier, la question du retour par voie terrestre se pose de manière concrète. Le TDAC s’applique-t-il au fameux Pont de l’Amitié à Nong Khai ? Le principe d’une entrée = un TDAC vu plus haut s’applique bien évidemment ici aussi.
+          Le TDAC concerne aussi une arrivée par voie terrestre, notamment depuis le Laos. Il s&apos;agit d&apos;une formalité d&apos;entrée en Thaïlande, pas d&apos;une procédure permettant de déposer un DTV dans un pays où vous ne remplissez pas les conditions consulaires.
         </p>
         <figure className="my-8">
           <Image
@@ -346,7 +354,7 @@ export default function BlogArticleTdac() {
           </figcaption>
         </figure>
         <p className="mb-4">
-          La réponse est <strong className="text-white">oui</strong>. Les principaux postes frontières terrestres thaïlandais sont désormais équipés de terminaux de contrôle numériques. Lors de votre remplissage en ligne, vous devez simplement sélectionner l’option <em>« Land Border Checking Point »</em> et indiquer le nom exact du poste frontière (ex: Nong Khai Border Post). 
+          Renseignez le mode de transport terrestre et le poste d&apos;entrée proposé dans le formulaire. Le <a href="https://tdac.immigration.go.th/manual/en/" target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">guide de l&apos;Immigration</a> couvre les arrivées par terre, mer et air ; préparez les informations correspondant à votre trajet réel.
         </p>
         <p className="mb-4">
           Imprimez toujours une copie papier de votre QR Code de confirmation. Les infrastructures réseau aux frontières terrestres étant parfois capricieuses, afficher un PDF sur votre smartphone peut s’avérer complexe en zone blanche. De plus, gardez à l’esprit que les contrôles s’y durcissent de manière drastique.
@@ -443,7 +451,7 @@ export default function BlogArticleTdac() {
               <span className="text-gray-500 text-lg flex-none transition-transform group-open:rotate-45">+</span>
             </summary>
             <div className="px-5 py-4 bg-[#0d0d0d] border-t border-gray-800">
-              <p className="text-gray-400 text-sm leading-relaxed">Il est fortement recommandé de soumettre votre demande TDAC entre 72 heures et 24 heures avant l’heure prévue de votre vol pour éviter tout stress inutile à l’aéroport d’embarquement.</p>
+              <p className="text-gray-400 text-sm leading-relaxed">Soumettez le TDAC dans les trois jours précédant votre arrivée en Thaïlande, date d'arrivée comprise. Cette fenêtre se calcule sur l'arrivée, pas sur le départ du vol ; aucun minimum de 24 heures n'est publié dans la FAQ officielle.</p>
             </div>
           </details>
 
@@ -453,7 +461,7 @@ export default function BlogArticleTdac() {
               <span className="text-gray-500 text-lg flex-none transition-transform group-open:rotate-45">+</span>
             </summary>
             <div className="px-5 py-4 bg-[#0d0d0d] border-t border-gray-800">
-              <p className="text-gray-400 text-sm leading-relaxed">Non, l’application THIM ne remplace pas le TDAC. THIM est un outil complémentaire de suivi sanitaire et d’enregistrement local provincial, tandis que le TDAC est la déclaration officielle d’immigration nécessaire pour franchir la frontière nationale.</p>
+              <p className="text-gray-400 text-sm leading-relaxed">THIM signifie Thailand Immigration Management. Cette plateforme de l'Immigration intègre le TDAC ; ce n'est pas un outil sanitaire provincial distinct. La carte d'arrivée peut être préparée sur le portail officiel, sans affirmer une obligation d'installer l'application.</p>
             </div>
           </details>
 
@@ -473,7 +481,7 @@ export default function BlogArticleTdac() {
               <span className="text-gray-500 text-lg flex-none transition-transform group-open:rotate-45">+</span>
             </summary>
             <div className="px-5 py-4 bg-[#0d0d0d] border-t border-gray-800">
-              <p className="text-gray-400 text-sm leading-relaxed">Pas de panique. Si le scanner automatique rencontre un problème technique lors du contrôle au guichet, présentez l’email de confirmation officiel reçu lors de votre inscription ou la version PDF enregistrée hors-ligne sur votre smartphone. Les agents de l’immigration procéderont à une validation manuelle immédiate via votre numéro de passeport.</p>
+              <p className="text-gray-400 text-sm leading-relaxed">Présentez la confirmation reçue par courriel ou téléchargée, avec votre passeport, et demandez l'aide d'un agent. Si la confirmation manque avant le voyage, utilisez l'assistance du portail officiel. Aucun délai de validation manuelle immédiate n'est garanti.</p>
             </div>
           </details>
         </div>

@@ -6,8 +6,8 @@ import { baseUrl, getSortedBlogPosts } from './blog/posts';
 // ne doit pas les faire avancer.
 const DATES_MODIFICATION_CONTENU = {
   '/': '2026-09-25', // Argument du film explicatif.
-  '/blog': '2026-09-25', // Description du blog.
-  '/faq': '2026-12-15', // Seuil parisien, trois relevés mensuels et source officielle.
+  '/blog': '2026-12-25', // Résumés des guides fonds bancaires et TDAC.
+  '/faq': '2026-12-25', // Réponses consulaires et fiscales sourcées.
   '/eligibilite': '2026-09-25', // Texte de confirmation et prise de rendez-vous.
   '/contact': '2026-09-25', // Interlocuteur unique et délai de réponse.
   '/mentions-legales': '2026-09-18', // Identité légale et informations de l'entreprise.
